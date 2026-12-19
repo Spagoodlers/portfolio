@@ -1,0 +1,223 @@
+{
+  "art": [
+    {
+      "src": "media/art/cheongja-platform.jpg",
+      "title": "Attack on Cheongja Platform",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/foothills.jpg",
+      "title": "Foothills",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/mass-driver.jpg",
+      "title": "Mass Driver",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/megacity.jpg",
+      "title": "Megacity",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/portrait.jpg",
+      "title": "Portrait Study",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/sunset.jpg",
+      "title": "Sunset Lake",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/statue-before-the-sea.jpg",
+      "title": "Statue Before the Sea",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/desk-scene.jpg",
+      "title": "Desk Scene",
+      "medium": "Blender render",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/corridor.jpg",
+      "title": "Sci-Fi Corridor",
+      "medium": "Blender render",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/indie-darlings.jpg",
+      "title": "Indie Darlings Logo",
+      "medium": "Blender motion graphics",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/cyberpunk-study.jpg",
+      "title": "Cyberpunk Study",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/floating.jpg",
+      "title": "Floating",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/city-values.jpg",
+      "title": "City Values",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/spooky-value.jpg",
+      "title": "Spooky Value Study",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/arcane-sphere.jpg",
+      "title": "Arcane Sphere",
+      "medium": "Blender render",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/let-it-go.jpg",
+      "title": "Had To Let It Go",
+      "medium": "Blender render",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/vibes.jpg",
+      "title": "Vibes",
+      "medium": "Blender render",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/lab-scene.jpg",
+      "title": "Lab Scene",
+      "medium": "Blender render",
+      "cat": "3d"
+    },
+    {
+      "src": "media/art/skull-mountain.jpg",
+      "title": "Skull Mountain",
+      "medium": "Blender render",
+      "cat": "3d"
+    }
+  ],
+  "videos": [
+    {
+      "id": "BPsD11MwLN0",
+      "title": "Vampire Special Order (Gameplay Trailer)",
+      "cat": "games"
+    },
+    {
+      "id": "y2txg-be-hk",
+      "title": "Vampire Special Order (Cinematic Trailer)",
+      "cat": "games"
+    },
+    {
+      "id": "6nDsq7pvp4o",
+      "title": "Delver of the Depths",
+      "cat": "games"
+    },
+    {
+      "id": "L7BgdorTgSU",
+      "title": "Slenderwave & The Eight Vibez (Teaser Trailer)",
+      "cat": "games"
+    },
+    {
+      "id": "-DYsB1mvOew",
+      "title": "Endless Runner - GMTK 2021 Game Jam Submission",
+      "cat": "games"
+    },
+    {
+      "id": "m1yPuFXSxTE",
+      "title": "Station Lockdown",
+      "cat": "games"
+    },
+    {
+      "id": "EtjpxY-1ebo",
+      "title": "Painting Timelapse #1",
+      "cat": "art"
+    },
+    {
+      "id": "p8MTav31zmo",
+      "title": "Painting Timelapse #2",
+      "cat": "art"
+    },
+    {
+      "id": "zNaghjXgjR0",
+      "title": "Indie Darlings - YouTube Channel Intro",
+      "cat": "art"
+    },
+    {
+      "id": "nalaJPbhx60",
+      "title": "CupVHSFilter",
+      "cat": "more"
+    },
+    {
+      "id": "L78E5NWOj1E",
+      "title": "Masks of Nyarlathotep - London - Campaign Intro",
+      "cat": "tabletop"
+    },
+    {
+      "id": "Xp0LNSeuvTs",
+      "title": "Masks of Nyarlathotep - NYC - Campaign Intro",
+      "cat": "tabletop"
+    },
+    {
+      "id": "TT3rzfNWUaU",
+      "title": "Masks of Nyarlathotep - Peru - Campaign Intro",
+      "cat": "tabletop"
+    },
+    {
+      "id": "7vg5fUu2HJc",
+      "title": "Call of Cthulhu - Vermonters (TTRPG Intro)",
+      "cat": "tabletop"
+    },
+    {
+      "id": "ur5fI1OpU9I",
+      "title": "Cyberpunk Red on VTT (Preview)",
+      "cat": "tabletop"
+    }
+  ],
+  "repos": [
+    {
+      "name": "moonsync",
+      "lang": "Python",
+      "desc": "Syncs .po translation files with Calibre, for MoonRead+ readers.",
+      "stars": 4
+    },
+    {
+      "name": "recipe-box-web",
+      "lang": "JavaScript",
+      "desc": "A no-nonsense recipe box."
+    },
+    {
+      "name": "codepoems",
+      "lang": "HTML",
+      "desc": "Poetry, but it's code. Runs locally."
+    },
+    {
+      "name": "mtpu_source",
+      "lang": "Python",
+      "desc": "A magic thermal printing utility."
+    },
+    {
+      "name": "interactiveresume",
+      "lang": "HTML",
+      "desc": "This very site."
+    }
+  ]
+}

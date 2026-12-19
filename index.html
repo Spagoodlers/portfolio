@@ -4,127 +4,293 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Spagoodlers | Interactive Resume</title>
+  <meta name="color-scheme" content="only light" />
+  <meta name="darkreader-lock" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Matthew Cossum (Spagoodlers): game developer and designer. Unity developer at Ideum. Games, art, videos and code." />
+  <link rel="canonical" href="https://spagoodlers.github.io/interactiveresume/" />
+  <meta name="theme-color" content="#fbfaf6" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Matthew Cossum (Spagoodlers): game developer and designer" />
+  <meta property="og:description" content="I make games, and I show the ones that didn't work too. Prototypes, painting, and what's under the hood." />
+  <meta property="og:url" content="https://spagoodlers.github.io/interactiveresume/" />
+  <meta property="og:image" content="https://spagoodlers.github.io/interactiveresume/media/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Matthew Cossum (Spagoodlers): game developer and designer" />
+  <meta name="twitter:description" content="I make games, and I show the ones that didn't work too. Prototypes, painting, and what's under the hood." />
+  <meta name="twitter:image" content="https://spagoodlers.github.io/interactiveresume/media/og.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Matthew Cossum","alternateName":"Spagoodlers","jobTitle":"Game developer and designer","url":"https://spagoodlers.github.io/interactiveresume/","address":{"@type":"PostalAddress","addressLocality":"Albuquerque","addressRegion":"NM","addressCountry":"US"},"worksFor":{"@type":"Organization","name":"Ideum"},"sameAs":["https://github.com/Spagoodlers","https://spagoodlers.itch.io/","https://www.artstation.com/spagoodlers","https://www.youtube.com/@spagoodlers"]}</script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📓</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="container">
-    <!-- About Section -->
-    <section id="about">
-      <div class="hero-content">
-        <div class="name-line">
-          <h1>Matthew Cossum</h1>
-        </div>
-        <div class="title-line">
-          <span class="handle">Game Developer</span>
-        </div>
-        <p class="contact-info">
-          Albuquerque, New Mexico | MatthewCossum@gmail.com
-        </p>
-        <div class="social-links">
-          <h3>Connect With Me</h3>
-          <div class="social-grid">
-            <a href="https://github.com/Spagoodlers" target="_blank" class="social-link github">
-              <span class="social-icon">📦</span>
-              <span class="social-text">GitHub</span>
-            </a>
-            <a href="https://spagoodlers.itch.io/" target="_blank" class="social-link itch">
-              <span class="social-icon">🎮</span>
-              <span class="social-text">itch.io</span>
-            </a>
-            <a href="https://www.artstation.com/spagoodlers" target="_blank" class="social-link artstation">
-              <span class="social-icon">🎨</span>
-              <span class="social-text">ArtStation</span>
-            </a>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <!-- Divider tabs -->
+  <nav class="tabs" aria-label="Sections">
+    <ul>
+      <li><a href="#about" class="t1">About</a></li>
+      <li><a href="#skills" class="t2">Skills</a></li>
+      <li><a href="#experience" class="t3">Experience</a></li>
+      <li><a href="#games" class="t4">Games</a></li>
+      <li><a href="#art" class="t5">Art</a></li>
+      <li><a href="#videos" class="t6">Videos</a></li>
+      <li><a href="#code" class="t1">Code</a></li>
+      <li><a href="#contact" class="t2">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- The notebook cover, lying on the desk -->
+  <header class="desk" id="about">
+        <div class="cover">
+          <div class="cover-label">
+            <p class="cover-small">Game dev · design · art · everything else</p>
+            <h1>Matthew Cossum</h1>
+            <p class="cover-fields">
+              <span>Also known as <b>Spagoodlers</b></span>
+              <span>Based in <b>Albuquerque, NM</b></span>
+              <span>Currently <b>Developer at Ideum</b></span>
+            </p>
           </div>
+        </div>
+  </header>
+
+  <main>
+    <!-- INTRO: first page -->
+    <section id="intro" class="cover-section">
+      <div class="wrap">
+        <div class="intro">
+          <div class="intro-text">
+            <h2 class="hello">Hey, I'm Matthew.</h2>
+            <p>I'm a game developer and designer in Albuquerque. I design, program, paint and write, and I've built games in Unity, Unreal, Godot, Pico-8 and LÖVE. I'm self-taught and I've been at it for more than five years.</p>
+            <p>Right now I write Unity software for interactive museum exhibits at Ideum. Before that I worked for myself for three years, making games start to finish. On the side I paint and run tabletop RPGs for paying players.</p>
+            <p>Most of my games start as prototypes to find out if the idea is fun. Plenty of them die, and I show those too. Open any game to see what I built, how it works and what the repo says about it.</p>
+            <div class="links">
+              <a class="btn" href="https://github.com/Spagoodlers" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn" href="https://spagoodlers.itch.io/" target="_blank" rel="noopener">itch.io</a>
+              <a class="btn" href="https://www.artstation.com/spagoodlers" target="_blank" rel="noopener">ArtStation</a>
+              <a class="btn" href="https://www.youtube.com/@spagoodlers" target="_blank" rel="noopener">YouTube</a>
+              <a class="btn btn-hl" href="resume.pdf" download="Matthew_Cossum_Resume.pdf">Download resume (PDF)</a>
+            </div>
+          </div>
+
+          <aside class="intro-side">
+            <figure class="polaroid" id="hero-art">
+              <img src="media/art/foothills.jpg" alt="Foothills, a digital painting" />
+              <figcaption>Foothills</figcaption>
+            </figure>
+            <div class="facts" id="status">
+              <h3>The short version</h3>
+              <ul>
+                <li><b data-count="games">0</b> games released</li>
+                <li><b data-count="protos">0</b> prototypes</li>
+                <li><b data-count="engines">0</b> engines across them</li>
+                <li><b data-count="videos">0</b> videos</li>
+                <li><b data-count="art">0</b> paintings &amp; renders</li>
+              </ul>
+            </div>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- Transition Zone -->
-    <div class="transition-zone" data-from="about" data-to="skills"></div>
-
-    <!-- Skills Section -->
+    <!-- SKILLS -->
     <section id="skills">
-      <div class="skills-content">
-        <h2>Skills</h2>
+      <div class="wrap">
+        <h2 class="heading">Skills</h2>
+        <p class="sub">The short list, grouped by what it's for.</p>
         <div class="skills-grid">
-          <div class="skill-category">
-            <h3>Design</h3>
-            <p>Game Design, Level Design, Systems Design, Player Experience, Game Mechanics, Balancing, User Interface Design</p>
-          </div>
-          <div class="skill-category">
-            <h3>Art & Tech Art</h3>
-            <p>2D Art, Animation, Shaders, Visual Effects, Asset Creation, Pixel Art, 3D Modeling, Texturing, Lighting</p>
-          </div>
-          <div class="skill-category">
-            <h3>Narrative</h3>
-            <p>Story Writing, Dialogue, World Building, Environmental Storytelling, Character Development, Quest Design</p>
-          </div>
-          <div class="skill-category">
-            <h3>Technical</h3>
-            <p>Unity (C#), Godot (GDScript), Version Control (Git), Rapid Prototyping, Pico-8, RPG Maker V</p>
-          </div>
-          <div class="skill-category">
-            <h3>Creative Tools</h3>
-            <p>Adobe Creative Cloud (Photoshop, Illustrator, After Effects), DaVinci Resolve, Blender, Aseprite, DAWs (Digital Audio Workstations)</p>
-          </div>
-          <div class="skill-category">
-            <h3>Industry Skills</h3>
-            <p>Project Management, Team Collaboration, Game Jam Development, Rapid Iteration, Documentation, Playtesting, Quality Assurance</p>
-          </div>
+          <article class="card">
+            <h3>Design &amp; writing</h3>
+            <ul class="tags"><li>Game design</li><li>Systems design</li><li>Level design</li><li>Narrative design</li><li>Prototyping</li><li>Playtesting</li><li>Documentation</li></ul>
+          </article>
+          <article class="card">
+            <h3>Programming</h3>
+            <ul class="tags"><li>Unity (C#)</li><li>GDScript</li><li>Lua</li><li>Python</li><li>Tools &amp; build pipelines</li><li>Git</li></ul>
+          </article>
+          <article class="card">
+            <h3>Art &amp; video</h3>
+            <ul class="tags"><li>Digital painting</li><li>Pixel art</li><li>Blender</li><li>Shaders</li><li>Video &amp; trailers</li></ul>
+          </article>
+          <article class="card wide">
+            <h3>Engines &amp; software</h3>
+            <ul class="tags"><li>Unity</li><li>Unreal Engine</li><li>Godot</li><li>Pico-8</li><li>LÖVE</li><li>RPG Maker</li><li>Aseprite</li><li>Krita</li><li>DaVinci Resolve</li></ul>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Transition Zone -->
-    <div class="transition-zone" data-from="skills" data-to="contact"></div>
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="wrap">
+        <h2 class="heading">Experience</h2>
+        <p class="sub">Newest first.</p>
 
-    <!-- Contact Section -->
+        <div class="log">
+          <article class="job">
+            <div class="when">2026 – now</div>
+            <div class="what">
+              <h3>Developer I <small>Ideum · Corrales, NM</small></h3>
+              <p>I write Unity software for interactive exhibits and multitouch hardware: the touch tables and walls you find in museums. Clients are cultural institutions, private industry and government.</p>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="when">2023 – 2026</div>
+            <div class="what">
+              <h3>Independent &amp; contract game dev <small>Self-employed</small></h3>
+              <p>I worked for myself for three years and shipped games and interactive projects start to finish.</p>
+              <ul>
+                <li>Mostly solo, so I wore every hat: gameplay systems, levels, puzzles, UI, story, 3D, sound and trailers.</li>
+                <li>Prototyped early and often, so I knew what was fun before committing to a big build.</li>
+                <li>Built my own tools: build pipelines, data-driven systems, editors.</li>
+                <li>Used Unity, Unreal, Godot, Pico-8 and LÖVE, whichever fit the project.</li>
+                <li>Scoping, testing, docs and release landed on me too, which taught me a lot.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="when">2022 – now</div>
+            <div class="what">
+              <h3>Professional Game Master <small>StartPlaying.com</small></h3>
+              <p>I get paid to run tabletop RPGs. I write long mystery and investigation campaigns with maps, handouts and props, then run them live for groups.</p>
+              <ul>
+                <li>It's the fastest playtesting I know. You watch people get confused, bored or hooked in real time.</li>
+                <li>After every session I retune pacing, difficulty and clarity based on what the table did.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="when">2017 – 2022</div>
+            <div class="what">
+              <h3>Administrative Assistant III <small>Popejoy Hall · Albuquerque, NM</small></h3>
+              <p>Five years behind the scenes at a big performing-arts venue: events, scheduling, marketing, tech and logistics. Lots of people and deadlines. I taught myself programming and game design on the side, and that's where all this started.</p>
+            </div>
+          </article>
+
+          <article class="job">
+            <div class="when">2014 – 2017</div>
+            <div class="what">
+              <h3>University of New Mexico <small>Albuquerque, NM</small></h3>
+              <p>I studied philosophy with a pre-law focus. I left before finishing the degree.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GAMES -->
+    <section id="games">
+      <div class="wrap">
+        <h2 class="heading">Games</h2>
+        <p class="sub">Newest first, with shipped and unshipped games mixed together, because that's the order I built them in. Open one for screenshots, what's under the hood and where to play.</p>
+        <div class="start" id="start-here" hidden></div>
+        <div class="chips" id="game-filters" role="group" aria-label="Filter games">
+          <button class="chip is-on" data-filter="all">All</button>
+          <button class="chip" data-filter="released">Released</button>
+          <button class="chip" data-filter="prototype">Prototypes</button>
+        </div>
+        <div id="game-grid" class="game-grid"></div>
+      </div>
+    </section>
+
+    <!-- ART -->
+    <section id="art">
+      <div class="wrap">
+        <h2 class="heading">Art</h2>
+        <p class="sub">Paintings, 3D work and art from my games. Click one to see it bigger.</p>
+        <div class="chips" id="art-filters" role="group" aria-label="Filter art">
+          <button class="chip is-on" data-filter="all">All</button>
+          <button class="chip" data-filter="painting">Paintings</button>
+          <button class="chip" data-filter="3d">3D &amp; motion</button>
+          <button class="chip" data-filter="game">Game art</button>
+          <button class="chip" data-filter="edit">Edits</button>
+        </div>
+        <div class="art-car" role="region" aria-roledescription="carousel" aria-label="Art gallery">
+          <button class="car-btn" id="art-prev" aria-label="Previous images">&#8249;</button>
+          <div id="art-grid" class="art-grid" aria-live="polite"></div>
+          <button class="car-btn" id="art-next" aria-label="Next images">&#8250;</button>
+        </div>
+        <p class="more"><span class="car-count" id="art-count" aria-live="polite"></span>
+          <a href="https://www.artstation.com/spagoodlers" target="_blank" rel="noopener">More on ArtStation →</a></p>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos">
+      <div class="wrap">
+        <h2 class="heading">Videos</h2>
+        <p class="sub">Trailers, painting timelapses and the intro videos I make for my tabletop campaigns.</p>
+        <div class="chips" id="video-filters" role="group" aria-label="Filter videos">
+          <button class="chip is-on" data-filter="all">All</button>
+          <button class="chip" data-filter="games">Games</button>
+          <button class="chip" data-filter="art">Art</button>
+          <button class="chip" data-filter="tabletop">Tabletop</button>
+          <button class="chip" data-filter="more">Other</button>
+        </div>
+        <div id="video-grid" class="video-grid"></div>
+        <p class="more"><a href="https://www.youtube.com/@spagoodlers" target="_blank" rel="noopener">Whole channel on YouTube →</a></p>
+      </div>
+    </section>
+
+    <!-- CODE -->
+    <section id="code">
+      <div class="wrap">
+        <h2 class="heading">Code</h2>
+        <p class="sub">Small tools and side projects. The bigger work is in the Games section.</p>
+        <div id="repo-grid" class="repo-grid"></div>
+        <p class="more"><a href="https://github.com/Spagoodlers" target="_blank" rel="noopener">Everything else on GitHub →</a></p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
     <section id="contact">
-      <div class="contact-content">
-        <h2>Get In Touch</h2>
-        <p>Interested in collaborating or have questions? I'd love to hear from you!</p>
-        <p>Email: MatthewCossum@gmail.com</p>
-        <p>Location: Albuquerque, New Mexico</p>
-        
-        <div class="resume-download">
-          <a href="resume.pdf" class="resume-link" download="Matthew_Cossum_Resume.pdf">
-            <span class="resume-icon">📄</span>
-            <span class="resume-text">Download Resume</span>
-          </a>
+      <div class="wrap">
+        <div class="note">
+          <h2 class="heading">Say hi</h2>
+          <p>Always happy to talk games, design, or whatever you're making. Email is the easiest way to reach me.</p>
+          <p class="email"><a href="mailto:MatthewCossum@gmail.com">MatthewCossum@gmail.com</a></p>
+          <p class="where">Albuquerque, New Mexico</p>
+          <div class="links">
+            <a class="btn btn-hl" href="resume.pdf" download="Matthew_Cossum_Resume.pdf">Download resume (PDF)</a>
+            <a class="btn" href="https://github.com/Spagoodlers" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.artstation.com/spagoodlers" target="_blank" rel="noopener">ArtStation</a>
+            <a class="btn" href="https://www.youtube.com/@spagoodlers" target="_blank" rel="noopener">YouTube</a>
+            <a class="btn" href="https://spagoodlers.itch.io/" target="_blank" rel="noopener">itch.io</a>
+          </div>
         </div>
       </div>
     </section>
+  </main>
 
-    <!-- Transition Zone -->
-    <div class="transition-zone" data-from="contact" data-to="at-a-glance"></div>
+  <footer class="footer"><p>Made by hand in Albuquerque.</p></footer>
+  <a href="#about" class="to-top" aria-label="Back to top" id="to-top" hidden>↑ Top</a>
 
-    <!-- At A Glance Section -->
-    <section id="at-a-glance">
-      <div class="at-glance-content">
-        <h2>Projects At A Glance</h2>
-        <p class="at-glance-description">Quick overview of all projects - click any to see details</p>
-        <div id="projects-index" class="projects-index-grid">
-          <!-- Projects will be dynamically inserted here -->
-        </div>
-      </div>
-    </section>
-
-    <!-- Transition Zone -->
-    <div class="transition-zone" data-from="at-a-glance" data-to="projects"></div>
-
-    <!-- Project Sections (Dynamic) -->
-    <div id="projects-container">
+  <!-- Game details -->
+  <dialog id="project-dialog" class="modal" aria-labelledby="pd-title">
+    <div class="sheet" id="pd-win">
+      <button class="modal-close" aria-label="Close" data-close>✕</button>
+      <div id="pd-body"></div>
     </div>
-  </div>
+  </dialog>
 
-  
-  <!-- Timeline Navigation -->
-  <div id="timeline">
-    <div class="timeline-container">
-      <div class="timeline"></div>
-    </div>
-  </div>
+  <!-- Image viewer -->
+  <dialog id="lightbox" class="modal lightbox" aria-label="Image viewer">
+    <button class="modal-close" aria-label="Close" data-close>✕</button>
+    <button class="lb-nav lb-prev" aria-label="Previous">◀</button>
+    <figure class="lb-fig">
+      <img id="lb-img" alt="" />
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" aria-label="Next">▶</button>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
