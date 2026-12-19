@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261219').then((r) => r.json()),
-      fetch('content.json?v=20261219').then((r) => r.json()),
+      fetch('projects.json?v=20261220').then((r) => r.json()),
+      fetch('content.json?v=20261220').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];

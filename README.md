@@ -1,6 +1,6 @@
 # Portfolio
 
-My portfolio site: <https://spagoodlers.github.io/interactiveresume/>
+My portfolio site: <https://spagoodlers.github.io/portfolio/>
 
 It's a plain HTML, CSS and JavaScript page with no framework and no build step. I wanted something I could open, edit and deploy without a toolchain getting in the way.
 
