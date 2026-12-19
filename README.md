@@ -44,3 +44,5 @@ Pushing to `main` deploys to GitHub Pages through the workflow in `.github/workf
 ## Photo credits
 
 The pushpins (`media/textures/pin-*.png`) are cut from a photograph, "Push-pin.jpg" by Xiaopihar on Wikimedia Commons, licensed CC BY-SA 4.0. I recolored them for blue, green and yellow. The masking-tape strips are in `media/textures/`. No generated art is used on the page.
+
+When you change CSS, JS or the JSON files, bump the `?v=` number in `index.html` and `script.js` so visitors do not get stale cached copies (GitHub Pages caches for 10 minutes).
