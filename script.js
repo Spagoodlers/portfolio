@@ -1,4 +1,4 @@
-// Spagoodlers interactive resume
+// Spagoodlers portfolio
 (() => {
   'use strict';
 

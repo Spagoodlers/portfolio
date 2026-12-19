@@ -1,4 +1,4 @@
-# Interactive resume
+# Portfolio
 
 My portfolio site: <https://spagoodlers.github.io/interactiveresume/>
 
