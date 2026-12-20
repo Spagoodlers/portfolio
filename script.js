@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20270106').then((r) => r.json()),
-      fetch('content.json?v=20270106').then((r) => r.json()),
+      fetch('projects.json?v=20270107').then((r) => r.json()),
+      fetch('content.json?v=20270107').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -347,7 +347,7 @@
     if (!books[id]) {
       $('#rd-body').innerHTML = '<p class="rd-end">Loading…</p>';
       try {
-        books[id] = (await fetch(`writing/${encodeURIComponent(id)}.json?v=20270106`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })).chapters;
+        books[id] = (await fetch(`writing/${encodeURIComponent(id)}.json?v=20270107`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })).chapters;
       } catch (err) {
         $('#rd-body').innerHTML = '<p class="rd-end">Could not load the text. Please try again later.</p>';
         return;
