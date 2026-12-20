@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261223" />
+  <link rel="stylesheet" href="styles.css?v=20261224" />
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -212,13 +212,15 @@
           <button class="chip" data-filter="3d">3D &amp; motion</button>
           <button class="chip" data-filter="game">Game art</button>
         </div>
-        <div class="art-car" role="region" aria-roledescription="carousel" aria-label="Art gallery">
-          <button class="car-btn" id="art-prev" aria-label="Previous images">&#8249;</button>
-          <div id="art-grid" class="art-grid" aria-live="polite"></div>
-          <button class="car-btn" id="art-next" aria-label="Next images">&#8250;</button>
+        <div class="art-car" role="region" aria-label="Art gallery">
+          <div id="art-grid" class="art-grid"></div>
+          <nav class="pager" id="art-pager" aria-label="Art pages">
+            <button class="pg-btn" id="art-prev" type="button">&#8249; Prev</button>
+            <span class="pg-text"><span id="art-count" aria-live="polite"></span><small id="art-total"></small></span>
+            <button class="pg-btn" id="art-next" type="button">Next &#8250;</button>
+          </nav>
         </div>
-        <p class="more"><span class="car-count" id="art-count" aria-live="polite"></span>
-          <a href="https://www.artstation.com/spagoodlers" target="_blank" rel="noopener">More on ArtStation →</a></p>
+        <p class="more"><a href="https://www.artstation.com/spagoodlers" target="_blank" rel="noopener">More on ArtStation →</a></p>
       </div>
     </section>
 
@@ -300,6 +302,6 @@
     </figure>
   </dialog>
 
-  <script src="script.js?v=20261223"></script>
+  <script src="script.js?v=20261224"></script>
 </body>
 </html>

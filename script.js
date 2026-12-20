@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261223').then((r) => r.json()),
-      fetch('content.json?v=20261223').then((r) => r.json()),
+      fetch('projects.json?v=20261224').then((r) => r.json()),
+      fetch('content.json?v=20261224').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -156,61 +156,54 @@
   }
 
   /* ---------- Art ---------- */
-  /* Art carousel: pages of tiles that push left/right, wrapping around forever */
+  /* Art grid: fixed-size pages with a pager underneath. The pager never moves, so you can click through quickly. */
   let artFilter = 'all';
-  const car = { page: 0, per: 4, busy: false };
-  const artPer = () => (innerWidth <= 560 ? 2 : innerWidth <= 860 ? 3 : 4);
-  const artPages = () => Math.max(1, Math.ceil(state.artList.length / car.per));
-  function artPageEl(page) {
-    const start = page * car.per;
-    const el = document.createElement('div');
-    el.className = 'art-page';
-    el.style.setProperty('--n', car.per);
-    el.innerHTML = state.artList.slice(start, start + car.per).map((a, k) => `
+  const car = { page: 0, cols: 4, rows: 2, minH: 0 };
+  const artLayout = () => (innerWidth <= 560 ? { cols: 2, rows: 3 } : innerWidth <= 860 ? { cols: 3, rows: 2 } : { cols: 4, rows: 2 });
+  const artPer = () => car.cols * car.rows;
+  const artPages = () => Math.max(1, Math.ceil(state.artList.length / artPer()));
+  const GHOST = 'data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=';
+  function drawArt() {
+    const grid = $('#art-grid');
+    const start = car.page * artPer();
+    const items = state.artList.slice(start, start + artPer());
+    grid.style.setProperty('--n', car.cols);
+    grid.innerHTML = items.map((a, k) => `
       <button class="art-item" data-i="${start + k}" aria-label="View ${esc(a.title)}">
         <img loading="lazy" src="${esc(a.src)}" alt="${esc(a.title)}" />
         <span>${esc(a.title)}<small>${esc(a.medium)}</small></span>
-      </button>`).join('');
-    return el;
-  }
-  function artNav() {
+      </button>`).join('')
+      // empty tiles on the last page keep the grid the same size
+      + Array.from({ length: artPer() - items.length }, () => `<div class="art-item art-ghost" aria-hidden="true"><img alt="" src="${GHOST}" /><span>&nbsp;<small>&nbsp;</small></span></div>`).join('');
+    grid.style.minHeight = '';
+    car.minH = Math.max(car.minH, grid.offsetHeight);
+    grid.style.minHeight = car.minH + 'px';
     const n = artPages();
-    $('#art-count').textContent = `${car.page + 1} / ${n} · ${state.artList.length} pieces`;
-    $('#art-prev').hidden = $('#art-next').hidden = n < 2;
+    $('#art-count').textContent = `Page ${car.page + 1} of ${n}`;
+    $('#art-total').textContent = `${state.artList.length} pieces`;
+    $('#art-pager').hidden = n < 2;
+    $('#art-prev').disabled = car.page === 0;
+    $('#art-next').disabled = car.page >= n - 1;
   }
   function renderArt(filter = artFilter) {
     artFilter = filter;
     state.artList = state.art.filter((a) => (filter === 'all' ? a.cat !== 'game' : a.cat === filter));
-    car.per = artPer(); car.page = 0; car.busy = false;
-    $('#art-grid').replaceChildren(artPageEl(0));
-    artNav();
+    Object.assign(car, artLayout(), { page: 0, minH: 0 });
+    drawArt();
   }
   function artGo(dir) {
-    const n = artPages();
-    if (n < 2 || car.busy) return;
-    car.page = (car.page + dir + n) % n;
-    const grid = $('#art-grid');
-    const cur = grid.querySelector('.art-page');
-    const next = artPageEl(car.page);
-    artNav();
-    if (reduceMotion) { grid.replaceChildren(next); return; }
-    car.busy = true;
-    next.style.transform = `translateX(${dir * 100}%)`;
-    grid.append(next);
-    void next.offsetWidth; // start from the off-screen position, then push both over
-    next.style.transform = 'translateX(0)';
-    cur.style.transform = `translateX(${-dir * 100}%)`;
-    let done = false;
-    const finish = () => { if (done) return; done = true; cur.remove(); car.busy = false; };
-    next.addEventListener('transitionend', finish, { once: true });
-    setTimeout(finish, 700);
+    const p = car.page + dir;
+    if (p < 0 || p >= artPages()) return;
+    car.page = p;
+    drawArt();
   }
   function artResize() {
-    if (artPer() === car.per) return;
-    const first = car.page * car.per;
-    car.per = artPer(); car.page = Math.floor(first / car.per); car.busy = false;
-    $('#art-grid').replaceChildren(artPageEl(car.page));
-    artNav();
+    const l = artLayout();
+    if (l.cols === car.cols && l.rows === car.rows) return;
+    const first = car.page * artPer();
+    Object.assign(car, l, { minH: 0 });
+    car.page = Math.floor(first / artPer());
+    drawArt();
   }
 
   function openLightbox(list, index) {
