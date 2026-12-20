@@ -463,7 +463,10 @@ main {
   animation: spin calc(var(--spf, .18s) * 36) steps(36) var(--sd, 0s) infinite;
 }
 @keyframes drift { from { transform: translate3d(-260px, 0, 0); } to { transform: translate3d(calc(100vw + 40px), var(--dy, 0px), 0); } }
-@keyframes bob { from { transform: translateY(-6px); } to { transform: translateY(6px); } }
+@keyframes bob { from { transform: translateY(calc(var(--amp, 6px) * -1)) rotate(calc(var(--tilt, 0deg) * -1)); } to { transform: translateY(var(--amp, 6px)) rotate(var(--tilt, 0deg)); } }
+@keyframes driftL { from { transform: translate3d(calc(100vw + 40px), 0, 0); } to { transform: translate3d(-260px, var(--dy, 0px), 0); } }
+.drift.rtl { animation-name: driftL; }
+.rtl .spr { scale: -1 1; }
 @keyframes spin { to { background-position-x: calc(var(--fw) * 36 * var(--px) * -1px); } }
 body:has(dialog[open]) :is(.drift, .bob, .spr) { animation-play-state: paused; }
 @media (max-width: 1000px) { .g-c { display: none; } }
