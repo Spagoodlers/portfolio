@@ -281,5 +281,23 @@
       "lang": "HTML",
       "desc": "This very site."
     }
+  ],
+  "writing": [
+    {
+      "id": "autonomous",
+      "title": "Autonomous",
+      "cover": "media/writing/autonomous-cover.jpg",
+      "blurb": "A novel set in near-future Los Angeles, with utility workers, a city transportation office, and a collective AI living inside a bodyguard. It is still a draft.",
+      "note": "Strong language and violence.",
+      "chapters": [
+        "Passenger",
+        "City Electric",
+        "Commute",
+        "Chauffeur",
+        "D.O.T",
+        "7-2 Offsuit"
+      ],
+      "words": 10589
+    }
   ]
 }

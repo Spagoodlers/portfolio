@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20270105').then((r) => r.json()),
-      fetch('content.json?v=20270105').then((r) => r.json()),
+      fetch('projects.json?v=20270106').then((r) => r.json()),
+      fetch('content.json?v=20270106').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -33,6 +33,7 @@
     state.featured = pj.featured || [];
     state.videos = content.videos;
     state.repos = content.repos;
+    state.writing = content.writing || [];
   }
 
   /* ---------- Games ---------- */
@@ -292,6 +293,69 @@
       </a>`).join('');
   }
 
+  /* ---------- Writing ---------- */
+  // The "Writing" section only shows if content.json has something in it. Each book opens a reader.
+  // Chapter text lives in writing/<id>.json and is fetched the first time the reader opens.
+  function renderWriting() {
+    const sec = $('#writing');
+    if (!state.writing.length) { sec.hidden = true; return; }
+    sec.hidden = false;
+    $('#writing-list').innerHTML = state.writing.map((w) => `
+      <article class="book">
+        <button type="button" class="book-cover" data-id="${esc(w.id)}" aria-label="Read ${esc(w.title)}"><img loading="lazy" src="${esc(w.cover)}" alt="Cover of ${esc(w.title)}" /></button>
+        <div class="book-text">
+          <h3>${esc(w.title)}</h3>
+          <p>${esc(w.blurb)}</p>
+          <p class="book-note">${w.chapters.length} chapters, about ${(Math.round(w.words / 100) * 100).toLocaleString('en-US')} words.${w.note ? ' ' + esc(w.note) : ''}</p>
+          <button type="button" class="btn btn-hl" data-id="${esc(w.id)}">Start reading</button>
+        </div>
+      </article>`).join('');
+  }
+
+  let readerSize = 0;
+  function setReaderSize(d) {
+    readerSize = Math.max(-2, Math.min(4, readerSize + d));
+    $('#rd-win').style.setProperty('--rd', (1.15 + readerSize * 0.1) + 'rem');
+    $('#rd-smaller').disabled = readerSize <= -2;
+    $('#rd-bigger').disabled = readerSize >= 4;
+  }
+  const books = {}; // id -> chapters, once loaded
+  let reading = null; // { id, i }
+  function showChapter(i) {
+    const w = state.writing.find((x) => x.id === reading.id);
+    const chs = books[reading.id];
+    reading.i = Math.max(0, Math.min(chs.length - 1, i));
+    const ch = chs[reading.i];
+    const last = reading.i === chs.length - 1;
+    $('#rd-chap').value = String(reading.i);
+    $('#rd-body').innerHTML = `
+      <p class="rd-book">${esc(w.title)} · Chapter ${reading.i + 1} of ${chs.length}</p>
+      <h2 class="rd-title" id="rd-title">${esc(ch.title)}</h2>
+      ${ch.blocks.map((b) => `<p${b.c ? ` class="${b.c}"` : ''}>${esc(b.t)}</p>`).join('')}
+      ${last
+        ? '<p class="rd-end">That is where the draft stops for now.</p><p class="rd-more">Thanks for reading.</p>'
+        : `<p class="rd-end">End of chapter ${reading.i + 1}.</p><p class="rd-more"><button type="button" class="btn btn-hl" id="rd-next">Next: ${esc(chs[reading.i + 1].title)} →</button></p>`}`;
+    $('#rd-body').scrollTop = 0;
+  }
+  async function openReader(id) {
+    const w = state.writing.find((x) => x.id === id);
+    if (!w) return;
+    const dlg = $('#reader-dialog');
+    $('#rd-chap').innerHTML = w.chapters.map((t, k) => `<option value="${k}">${k + 1}. ${esc(t)}</option>`).join('');
+    reading = { id, i: 0 };
+    if (!dlg.open) dlg.showModal();
+    if (!books[id]) {
+      $('#rd-body').innerHTML = '<p class="rd-end">Loading…</p>';
+      try {
+        books[id] = (await fetch(`writing/${encodeURIComponent(id)}.json?v=20270106`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })).chapters;
+      } catch (err) {
+        $('#rd-body').innerHTML = '<p class="rd-end">Could not load the text. Please try again later.</p>';
+        return;
+      }
+    }
+    showChapter(0);
+  }
+
   /* ---------- Filters ---------- */
   function wireFilters(groupId, render) {
     const group = $(groupId);
@@ -418,6 +482,12 @@
     });
     let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(artResize, 150); });
     wireFilters('#video-filters', renderVideos);
+    $('#writing-list').addEventListener('click', (e) => { const b = e.target.closest('[data-id]'); if (b) openReader(b.dataset.id); });
+    $('#rd-smaller').addEventListener('click', () => setReaderSize(-1));
+    $('#rd-bigger').addEventListener('click', () => setReaderSize(1));
+    setReaderSize(0);
+    $('#rd-chap').addEventListener('change', (e) => { if (reading && books[reading.id]) showChapter(+e.target.value); });
+    $('#rd-body').addEventListener('click', (e) => { if (e.target.closest('#rd-next') && reading) showChapter(reading.i + 1); });
 
     // Dialogs: close buttons, backdrop click, stop iframes when closed
     $$('dialog').forEach((d) => {
@@ -457,7 +527,7 @@
       initMenu();
       return;
     }
-    renderGames(); renderStart(); renderArt(); renderVideos(); renderRepos();
+    renderGames(); renderStart(); renderArt(); renderVideos(); renderWriting(); renderRepos();
     wire(); initHeroArt(); initCounters(); initMenu(); initToTop();
   });
 })();

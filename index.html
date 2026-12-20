@@ -25,8 +25,8 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📓</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20270105" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=20270106" />
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -40,6 +40,7 @@
       <li><a href="#games" class="t4">Games</a></li>
       <li><a href="#art" class="t5">Art</a></li>
       <li><a href="#videos" class="t6">Videos</a></li>
+      <li><a href="#writing" class="t2">Writing</a></li>
       <li><a href="#code" class="t1">Code</a></li>
       <li><a href="#contact" class="t2">Contact</a></li>
     </ul>
@@ -242,6 +243,15 @@
       </div>
     </section>
 
+    <!-- WRITING -->
+    <section id="writing" hidden>
+      <div class="wrap">
+        <h2 class="heading">Writing</h2>
+        <p class="sub">I write too. This is a novel I'm working on, and you can read all of it here.</p>
+        <div id="writing-list" class="writing-list"></div>
+      </div>
+    </section>
+
     <!-- CODE -->
     <section id="code">
       <div class="wrap">
@@ -286,6 +296,21 @@
     </div>
   </dialog>
 
+  <!-- Chapter reader -->
+  <dialog id="reader-dialog" class="modal" aria-labelledby="rd-title">
+    <div class="sheet reader" id="rd-win">
+      <div class="rd-bar">
+        <select id="rd-chap" class="rd-chap" aria-label="Chapter"></select>
+        <div class="rd-sizes" role="group" aria-label="Text size">
+          <button type="button" class="rd-size" id="rd-smaller" aria-label="Smaller text">A−</button>
+          <button type="button" class="rd-size" id="rd-bigger" aria-label="Larger text">A+</button>
+        </div>
+        <button class="modal-close" aria-label="Close" data-close>✕</button>
+      </div>
+      <article id="rd-body" class="rd-scroll" tabindex="0"></article>
+    </div>
+  </dialog>
+
   <!-- Image viewer -->
   <dialog id="lightbox" class="modal lightbox" aria-label="Image viewer">
     <button class="modal-close" aria-label="Close" data-close>✕</button>
@@ -306,7 +331,7 @@
     </figure>
   </dialog>
 
-  <script src="script.js?v=20270105"></script>
+  <script src="script.js?v=20270106"></script>
   <script src="props.js?v=1" defer></script>
 </body>
 </html>

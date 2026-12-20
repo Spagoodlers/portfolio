@@ -17,7 +17,7 @@ The page is data-driven. All the content lives in two JSON files and `script.js`
 | File | What's in it |
 | --- | --- |
 | `projects.json` | Every game: description, role, highlights, "under the hood" notes, art captions, links, dates |
-| `content.json` | Paintings, videos and repos |
+| `content.json` | Paintings, videos, repos and the Writing section (a book with a cover, a blurb and one chapter as a list of paragraphs, shown in the reader popup) |
 | `media/` | Screenshots, GIFs and art, one folder per game |
 | `world.js` | The slow, wobbly backdrop behind the page, drawn on a small canvas |
 | `media/props/` | The floating office props (sprite sheets) and their credits |
