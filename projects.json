@@ -4,7 +4,7 @@
       "id": "slenderwave",
       "title": "Slenderwave & The Eight Vibez",
       "nickname": "Slenderwave",
-      "description": "A vaporwave horror game in a neon arcade, soaked in VHS static. Doc Karl and I made it for the Vaporwave Horror Jam. Dread Central wrote it up and a bunch of YouTubers played it. I built the environments and levels and helped get it running in Unreal.",
+      "description": "A vaporwave horror game set in a neon arcade, all VHS static. Doc Karl and I made it for the Vaporwave Horror Jam.",
       "engine": "Unreal Engine",
       "trailer": "https://www.youtube.com/embed/L7BgdorTgSU",
       "mediaPath": "media/slenderwave/",
@@ -26,10 +26,8 @@
         "Unreal Engine"
       ],
       "highlights": [
-        "Dread Central covered it in their Ultra-Indie Daily Dose",
-        "Several YouTubers played it (a few are below)",
-        "I built the environments and levels, and handled development and implementation",
-        "Made with Doc Karl for the Vaporwave Horror Jam, in Unreal Engine"
+        "My role: environments, levels, and getting it running in Unreal. Made with Doc Karl",
+        "Dread Central wrote it up, and a few YouTubers played it (some below)"
       ],
       "press": [
         {
@@ -62,17 +60,16 @@
       ],
       "dates": "Aug 2021",
       "build": [
-        "Environment and level design: a Miami arcade full of neon cabinets, dark corridors and VHS static",
-        "The camcorder look: REC light and a 'Jan. 01 1988' date stamp over the whole game",
-        "Development and implementation in Unreal Engine alongside Doc Karl",
-        "Made for the Vaporwave Horror Jam and released free on itch.io"
+        "A Miami arcade full of neon cabinets and dark corridors",
+        "The camcorder look: a REC light and a Jan. 01 1988 date stamp over everything",
+        "Free on itch.io"
       ]
     },
     {
       "id": "vendless-runner",
       "title": "Vendless Runner",
       "nickname": "Vendless Runner",
-      "description": "My GMTK Game Jam 2021 entry, also posted as Endless Runner. A lone runner sprints down a striped hallway while the score, speed, and BPM keep climbing.",
+      "description": "My GMTK Game Jam 2021 entry (the jam title was Endless Runner). You run down a striped hallway while the score, speed and BPM keep climbing.",
       "engine": "Unreal Engine",
       "trailer": "https://www.youtube.com/embed/-DYsB1mvOew",
       "mediaPath": "media/endless-runner/",
@@ -95,22 +92,20 @@
       ],
       "embedUrl": "",
       "highlights": [
-        "Made in a weekend for the GMTK Game Jam 2021",
-        "Free demo on itch, with a trailer on my channel",
-        "Two names, one game: jam title Endless Runner, itch page Vendless"
+        "Made in a weekend",
+        "Free demo on itch, with a trailer on my channel"
       ],
       "dates": "2021",
       "build": [
-        "Score, BPM and speed all climb as you run, and there's a slow-mo meter in the HUD",
-        "A striped, endless hallway that keeps coming",
-        "Built in a weekend in Unreal Engine for the GMTK Game Jam 2021"
+        "Everything speeds up as you run, and there's a slow-mo meter in the HUD",
+        "Built in Unreal Engine"
       ]
     },
     {
       "id": "glark-vs-gooblins",
       "title": "Glark vs Gooblins",
       "nickname": "Glark vs Gooblins",
-      "description": "A small top-down arena crawler in Pico-8. Clear rooms, grab gear, and see how long Glark lasts against the Gooblins. You can play it right here.",
+      "description": "A small top-down arena crawler in Pico-8. Clear rooms, grab gear and see how long Glark lasts against the Gooblins. You can play it right here.",
       "engine": "Pico8",
       "trailer": "",
       "embedUrl": "media/glark-vs-gooblins/index.html",
@@ -132,16 +127,14 @@
         "Action Combat"
       ],
       "highlights": [
-        "Built in Pico-8, so the whole game lives in a 128x128 screen",
-        "Playable in your browser, right on this page"
+        "Playable in your browser, right on this page",
+        "The whole game fits on Pico-8's tiny 128x128 screen"
       ],
       "dates": "Oct 2023",
       "build": [
-        "About 1,600 lines of Lua and 80 functions, written for Pico-8's tiny memory limits",
-        "Hammer throws with flight and cooldowns, thrown bombs with explosions, health potions and collectibles",
-        "Gooblins spawn at doors, chase you, collide with each other and burst into gibs",
-        "Screen shake, invincibility frames and a game-over screen for feel",
-        "57 saved versions across ten working days in October 2023"
+        "Throw hammers and bombs, drink potions, grab collectibles",
+        "Gooblins spawn at doors, chase you and burst into gibs",
+        "Screen shake and invincibility frames so hits feel right"
       ]
     },
     {
@@ -167,42 +160,42 @@
         "editor.gif",
         {
           "f": "notes/p01-title.jpg",
-          "t": "Design doc, page 1: The pitch: an idle game where bouncy balls roll down a marble run, collect coins, and unlock more balls",
+          "t": "The pitch: bouncy balls roll down a marble run, collect coins and unlock more balls",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p07-philosophy.jpg",
-          "t": "Core philosophy: Cute, simple, child-like, accessible, bright. And what it is not: fast-paced, over-involved, stressful",
+          "t": "The philosophy: cute, simple, bright. Not fast, not stressful",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p09-squash.jpg",
-          "t": "On bouncing: Squash and stretch by velocity: a slow ball is a perfect sphere, a fast one stretches, impacts deform it most",
+          "t": "Squash and stretch: a slow ball stays round, a fast one stretches",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p12-loop.jpg",
-          "t": "Main loop: Time passes, get money, unlock a ball, drop it. The game mostly just happens",
+          "t": "The main loop: time passes, you earn money, unlock a ball, drop it",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p15-quarter.jpg",
-          "t": "The quarter: The only currency in the game: one quarter a minute, 25 minutes of play to earn $0.25",
+          "t": "The quarter, the only currency in the game",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p17-prize-machine.jpg",
-          "t": "Prize machine: Anatomy of the ball source: fishbowl, agitator, ball selector, machine run, exit",
+          "t": "The prize machine: fishbowl, agitator, ball selector and exit",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p23-tech-art.jpg",
-          "t": "Level technical art: Levels float in a void with a Blender-made skybox, an idea borrowed from Super Monkey Ball",
+          "t": "Levels float in a void with a Blender skybox, an idea borrowed from Super Monkey Ball",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p29-balls.jpg",
-          "t": "Balls and tech: A ball is a mesh plus a primary colour, a secondary colour and a texture",
+          "t": "A ball is a mesh, two colours and a texture",
           "m": "Design notes (handwritten)"
         }
       ],
@@ -219,19 +212,16 @@
         "Progression Systems"
       ],
       "highlights": [
-        "My role: solo. Every commit in the repo is mine",
-        "Built for a game jam over a few days in late June 2023",
-        "About 2,000 lines of GDScript, with Windows and HTML builds from one project",
-        "Also ships a mobile-friendly web version",
-        "Designed on paper first: a 29-page handwritten design doc covers the economy, level anatomy, screens and technical art (pages are in the gallery below)"
+        "My role: solo, design and code",
+        "Made for a game jam in late June 2023",
+        "Designed on paper first. The handwritten design doc is in the gallery below",
+        "Comes as a Windows build and a browser build that works on phones"
       ],
       "build": [
-        "Idle-game loop: ball dropper, tower and clicker buttons, collection of unlocked balls and prizes",
-        "Marble manager and previewer for the collection, plus a colour-and-texture editor so you can design your own ball",
-        "Procedural run spawner builds the environment the ball falls through, with a camera controller that tracks it",
-        "Same project exported twice: Windows build and a mobile-friendly HTML build",
-        "Marketing assets made for each release, including a 'Browser edition now available' cover",
-        "Game-jam pace: three commits, two days, then polish"
+        "Drop balls, buy towers, collect new balls and prizes",
+        "A little editor lets you design your own ball",
+        "The levels the ball falls through are generated as it goes",
+        "I made marketing art for each release"
       ],
       "dates": "Jun 2023"
     },
@@ -239,7 +229,7 @@
       "id": "art-and-cyrus",
       "title": "Art and Cyrus",
       "nickname": "Art & Cyrus",
-      "description": "A moody top-down sci-fi game set aboard a ship, opening with androids putting two generations of human workers out of a job. Made for a game jam.",
+      "description": "A moody top-down sci-fi game aboard a ship. It opens with androids putting two generations of human workers out of a job. Made for a game jam.",
       "engine": "Godot",
       "trailer": "",
       "mediaPath": "media/art-and-cyrus/",
@@ -266,17 +256,15 @@
         "Game Jam"
       ],
       "highlights": [
-        "My role: made nearly everything during the jam, with a few credited sound effects and textures",
-        "Public repo on the New Shape Studios GitHub",
-        "Built in Godot, with Dialogic handling the story",
-        "Explore rooms like the Medbay, Atrium, and Activity Room"
+        "My role: I made nearly everything during the jam, with a few credited sound effects and textures",
+        "Built in Godot, with Dialogic running the story",
+        "Explore rooms like the Medbay, the Atrium and the Activity Room"
       ],
       "dates": "Jan 2023",
       "build": [
-        "About 2,200 lines of GDScript, 36 scenes and roughly 50 dialogue files",
-        "A player controller for Art Bot, enemies, a companion in Cyrus, and ship interactables: doors and upgrades",
-        "A narrative controller driving Dialogic conversations in the story scenes",
-        "About 100 sprites and textures and 40 audio files, nearly all made during the jam"
+        "You play Art Bot, with a companion in Cyrus, plus enemies, doors and upgrades",
+        "Story scenes run on Dialogic conversations",
+        "Nearly all the sprites, textures and audio were made during the jam"
       ]
     },
     {
@@ -306,14 +294,12 @@
         "Exploration"
       ],
       "highlights": [
-        "Free on itch.io",
-        "Built in Godot and exported to the web"
+        "Built in Godot, free on itch.io"
       ],
       "dates": "May 2022",
       "build": [
-        "A black-and-white, room-building loop: place rooms like the Entryway and Observation Platform, then hit Delve",
-        "A hand-drawn spiral that tracks how deep you've gone, with a room counter",
-        "Exported to the web so it plays right in the itch.io page"
+        "Place rooms like the Entryway and the Observation Platform, then hit Delve",
+        "A hand-drawn spiral tracks how deep you've gone"
       ]
     },
     {
@@ -344,14 +330,14 @@
         "Character Design"
       ],
       "highlights": [
-        "My role: art, trailers and some of the design. Co-made with Doc Karl (New Shape Studios)",
+        "My role: art, trailers and some of the design. Made with Doc Karl (New Shape Studios)",
         "Gameplay and cinematic trailers are on my channel"
       ],
       "dates": "Mar 2022",
       "build": [
-        "Pixel art and portraits for Papa Dave's Poppin' Pizzeria",
+        "Pixel art and portraits for Papa Dave's",
         "Gameplay and cinematic trailers, cut and graded for the channel",
-        "Game design alongside Doc Karl: the special-order loop and training"
+        "Helped design the special-order loop and training"
       ]
     }
   ],
@@ -360,7 +346,7 @@
       "id": "corgi-canoneer",
       "title": "Corgi Canoneer",
       "nickname": "Corgi Canoneer (Bullet HECK)",
-      "description": "Physics based shoot em' up where you're an energetic corgi dragging a wagon with various weapons.",
+      "description": "A physics shoot-em-up where you're an energetic corgi dragging a wagon full of weapons.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -391,20 +377,15 @@
         "Spawn Systems"
       ],
       "highlights": [
-        "My role: lead dev. 28 of the repo's 33 commits are mine; two collaborators helped",
-        "Internal repo name is Bullet HECK, same game",
-        "About 2,000 lines of GDScript plus custom shaders, 37 scenes",
-        "The spawn system, weapon pickups and dog-and-wagon movement are in my commits"
+        "My role: lead dev. Two other people helped",
+        "The repo calls it Bullet HECK. Same game"
       ],
       "build": [
-        "Rope physics: the dog drags the wagon on a generated rope that can snap and be repaired mid-fight (it went through a V2 rewrite)",
-        "Wagon speed gets converted into damage, so swinging the wagon is a weapon",
-        "Bullets are data-driven: a JSON system passes bullet variations and rates of fire to the guns, so new weapons don't need new code",
-        "Weapons wheel, grenades, a hammer car, crits, floating damage numbers and camera shake for feel",
-        "Cellular-automata level generator plus a spawn system with weapon pickups",
-        "Built-in debug console with its own command handler, so I could test fast",
-        "Sandbox, local multiplayer and main-menu scenes; early controller support",
-        "Dev-logged along the way: the repo has a promo folder full of capture clips and GIFs from the 2-week sprint"
+        "The wagon hangs off a rope that can snap and be repaired mid-fight",
+        "Wagon speed turns into damage, so swinging it is a weapon",
+        "New weapons are just data, no new code",
+        "A debug console so I could test fast",
+        "Local multiplayer and a sandbox mode"
       ],
       "dates": "Apr 2022"
     },
@@ -412,7 +393,7 @@
       "id": "spectral-post",
       "title": "Spectral Post",
       "nickname": "Spectral Post",
-      "description": "Crazy Taxi like frantic delivery, but on an island of friendly ghosts who need their parcels moved around.",
+      "description": "Crazy Taxi style frantic delivery, on an island of friendly ghosts who need their parcels moved around.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -436,23 +417,20 @@
       "color": "#a8e6cf",
       "skills": [],
       "highlights": [
-        "Built in Godot",
-        "Designed around frantic, Crazy Taxi style deliveries",
-        "Built in a few weeks in December 2022"
+        "Built in Godot over a few weeks in December 2022"
       ],
       "dates": "Dec 2022",
       "build": [
-        "About 1,500 lines of GDScript across 14 scenes",
-        "Frantic delivery driving through a haunted island, with a speedometer and delivery timers",
-        "Dialogic for ghost conversations, plus a save and load system, pause menu and loading screen",
-        "Ghost logic and UI code, and a post-processing setup for the fog and moody lighting"
+        "A speedometer and delivery timers keep it frantic",
+        "Dialogic handles the ghost conversations",
+        "Fog and moody lighting for the island"
       ]
     },
     {
       "id": "fortunes-favors",
       "title": "Fortunes Favors",
       "nickname": "Fortunes",
-      "description": "Narrative point and click adventure where you're a conman intruding on the execution of a will. But, maybe you're family after all?",
+      "description": "A narrative point-and-click where you're a conman intruding on the execution of a will. But maybe you're family after all?",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -465,32 +443,32 @@
         "street.jpg",
         {
           "f": "notes/p01-cover.jpg",
-          "t": "Mini Jam 2023 notes: Theme: Fortune. Limitation: only one chance",
+          "t": "Mini Jam 2023 notes. Theme: Fortune. Limit: one chance",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p03-premise.jpg",
-          "t": "The premise: Frank, a well-loved patriarch, has died. You are his blood, technically, and nobody in the family knows you",
+          "t": "The premise: Frank has died, you're his blood, and nobody in the family knows you",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p04-family.jpg",
-          "t": "The family: A cast of suspects drawn up before any code existed",
+          "t": "The family, drawn up before any code existed",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p07-tone.jpg",
-          "t": "The tone: Nobody here harmed Frank. You are running a con on a dead man's family. Be cynical to win",
+          "t": "The tone: nobody here harmed Frank. You're running a con on a dead man's family",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p08-gameplay.jpg",
-          "t": "Gameplay layout: One screen, the executor in the centre as the judge. The story only advances through dialogue",
+          "t": "The layout: one screen, the executor in the middle as the judge",
           "m": "Design notes (handwritten)"
         },
         {
           "f": "notes/p13-scenes.jpg",
-          "t": "Scene plan: Brownstone street, foyer, office and lounge, planned for 4K",
+          "t": "Scene plan: street, foyer, office and lounge",
           "m": "Design notes (handwritten)"
         }
       ],
@@ -507,18 +485,15 @@
         "Godot"
       ],
       "highlights": [
-        "My role: design and code. Every commit in the repo is mine, and Joseph made the art",
-        "Joseph's hand-drawn rooms: the foyer, lounge, office, and street, each with separate line and color layers",
-        "A narrative point-and-click about a conman, a will, and a family that might be his own",
-        "Built in a day for a jam in Oct 2023, with a design doc in the repo",
-        "Started as a handwritten pitch: premise, family cast, tone and scene plan, all sketched before the jam clock started (pages in the gallery below)",
+        "My role: design and code. Joseph made the art, including the hand-drawn foyer, lounge, office and street",
+        "Made in a day for a jam in October 2023",
+        "It started as a handwritten pitch, and those pages are in the gallery below",
         "A jam prototype that didn't get developed further"
       ],
       "build": [
-        "Point-and-click movement with transition areas between rooms, items and spawns",
-        "A canvas with drag-and-drop for the con: you rummage around and snoop on a house",
-        "A dice roller and a snooping HUD",
-        "Narrative script plus NPCs; design document kept in the repo"
+        "Point-and-click movement between rooms",
+        "Drag and drop for the con: you rummage around and snoop on a house",
+        "A dice roller and a snooping HUD"
       ],
       "dates": "Oct 2023"
     },
@@ -526,7 +501,7 @@
       "id": "mythos-trail",
       "title": "Mythos Trail",
       "nickname": "Mythos",
-      "description": "Oregon Trail meets cosmic horror. You lead a party of survivors across a procedurally generated map of the US, through ten years of fog, managing food, health, sanity, and some very questionable decisions. It all plays out on an old terminal inside a bunker.",
+      "description": "Oregon Trail meets cosmic horror. You lead a party of survivors across a procedurally generated US, through ten years of fog, managing food, health, sanity and some very questionable decisions. It all plays out on an old terminal inside a bunker.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -539,27 +514,27 @@
         "bunker.jpg",
         {
           "f": "disclaimer.jpg",
-          "t": "The opening screen: a content warning, because it's a story generator that gets dark",
+          "t": "The opening screen is a content warning, because it gets dark",
           "m": "Screenshot"
         },
         {
           "f": "us-map.gif",
-          "t": "The whole country is the map: state lines drawn over a field of towns",
+          "t": "The whole country is the map",
           "m": "Gameplay GIF"
         },
         {
           "f": "route.gif",
-          "t": "A route across the map with named towns along the way",
+          "t": "A route across the map, with named towns",
           "m": "Gameplay GIF"
         },
         {
           "f": "towns.gif",
-          "t": "Hundreds of numbered towns to travel between (434: Hodges, 435: Millerville...)",
+          "t": "Hundreds of towns to travel between",
           "m": "Gameplay GIF"
         },
         {
           "f": "party.gif",
-          "t": "The party screen: each traveller's role and stats, from health and luck to sanity and occult",
+          "t": "The party screen: roles and stats, from health and luck to sanity and occult",
           "m": "Gameplay GIF"
         },
         {
@@ -569,7 +544,7 @@
         },
         {
           "f": "crt.gif",
-          "t": "The game lives inside a CRT computer, with menus over a wall of glyphs",
+          "t": "The game lives inside a CRT computer",
           "m": "Gameplay GIF"
         }
       ],
@@ -584,18 +559,15 @@
         "Resource Management"
       ],
       "highlights": [
-        "My role: solo. Every commit in the repo is mine",
-        "Fully written up in a design doc: three game modes, 15 skill stats, traits, faults, and addictions",
+        "My role: solo",
         "The map is built from real US county data, processed in QGIS",
-        "Two layers: a 3D bunker you explore, and a 2D text-adventure terminal where the trail happens",
-        "Inspired by The Mist, RimWorld, FTL, Oregon Trail, and Disco Elysium"
+        "A 3D bunker you explore, and a text-adventure terminal where the trail happens",
+        "Inspired by The Mist, RimWorld, FTL, Oregon Trail and Disco Elysium"
       ],
       "build": [
-        "Roughly 18,000 lines of GDScript across 115 scripts, which makes it my biggest Godot project",
-        "Encounter system built up over several named passes (encounter flow, encounter handling, 'the encounters work update')",
-        "Design doc written alongside the code: three modes, 15 skill stats, traits, faults and addictions",
-        "County-level US map made in QGIS and exported for the game",
-        "A small Python toolchain on the side for data prep"
+        "Encounters got built up over several passes until they felt right",
+        "The design doc grew alongside the code: game modes, skills, traits, faults and addictions",
+        "A little Python on the side for data prep"
       ],
       "dates": "Apr-May 2023"
     },
@@ -627,32 +599,32 @@
         "minigames.gif",
         {
           "f": "notes/main-loop.jpg",
-          "t": "Design bible: the main loop: Four eggs, four rivals. Minigames earn money, money buys eggs and grows the island, and every new egg hatches a new rival",
+          "t": "The main loop: four eggs, four rivals. Minigames earn money, money buys eggs and grows the island",
           "m": "Design notes"
         },
         {
           "f": "notes/day-loop.jpg",
-          "t": "Design bible: one day: Morning, day, evening, night. Eat, train, then a minigame in each slot, and betting closes the day",
+          "t": "One day: morning, day, evening, night, with betting to close it out",
           "m": "Design notes"
         },
         {
           "f": "notes/betting-flow.jpg",
-          "t": "Design bible: betting flow: Pick the glarks, assign minigames, then place bets on a slip",
+          "t": "Betting: pick the glarks, assign minigames, place your bets",
           "m": "Design notes"
         },
         {
           "f": "notes/interactables.jpg",
-          "t": "Design bible: island interactables: Structures, trainers, items and collectables, with the rules for what can be carried, sold or placed",
+          "t": "The island interactables: structures, trainers, items and collectables",
           "m": "Design notes"
         },
         {
           "f": "notes/life-cycle.jpg",
-          "t": "Design bible: glark life cycle: From egg to rival, and every way a glark can fall out of the loop",
+          "t": "The glark life cycle, from egg to rival",
           "m": "Design notes"
         },
         {
           "f": "notes/ui-views.jpg",
-          "t": "Design bible: UI views: The island view, the structure and glark views, minigame spectate and the island time rules",
+          "t": "UI views: the island, structures, glarks and minigame spectating",
           "m": "Design notes"
         }
       ],
@@ -669,21 +641,16 @@
         "Godot"
       ],
       "highlights": [
-        "My role: solo. Every commit in the repo is mine",
-        "Planned out in detail: the day loop, life cycle, shop, rivals, and betting minigames",
+        "My role: solo",
         "Inspired by the Chao gardens, but with horse-racing glarks",
-        "23 commits over five weeks (Feb to Mar 2024), about 8,000 lines of GDScript and 74 scenes",
-        "Updates were shipped as named releases: Phantom Camera, Movement Modes, Resources Refactor",
-        "Planned in a design bible first: a board of flow charts for the day loop, betting, life cycle and island interactables (in the gallery below)"
+        "Planned in a design bible first. A few boards are in the gallery below",
+        "Shipped as named updates: Betting, Time, Backpack, Shopping and so on"
       ],
       "build": [
-        "About 34 system folders, from time and calendar to trees and skies, so it grew bigger than I planned",
-        "Glark creator with a procedural rig and appearance manager, so every Glark can look different",
-        "Day/season calendar with schedules, events and structures that offer services",
-        "Betting, shops, backpack, items and training, plus minigames like foot race, fruit grab, guess the glark and glark kart",
-        "Dialogue and tutorial system, save/load, and a smooth-loading pass",
-        "Python helper tools in the repo, and a Phantom Camera pass for the camera",
-        "Shipped like a live game: each commit is a named update (Betting, Gooblins, Time, Backpack, Shopping...), 23 in five weeks"
+        "A glark creator, so every glark looks a little different",
+        "A day and season calendar with events and shops",
+        "Betting, training, and minigames like foot race, fruit grab and glark kart",
+        "It grew a lot bigger than I planned"
       ],
       "dates": "Feb-Mar 2024"
     },
@@ -691,7 +658,7 @@
       "id": "marin-corsair",
       "title": "1799: Marin Corsair",
       "nickname": "Marin Corsair",
-      "description": "An Age of Sail roguelike in the spirit of FTL. It's 1799, you're a French-aligned corsair, and you have to get news of the Nile to Havana while Britain, France and Spain all have reasons to stop you. Pico-8 cart, pixel art, my own tooling.",
+      "description": "An Age of Sail roguelike in the spirit of FTL. It's 1799, you're a French-aligned corsair, and you have to get news of the Nile to Havana while Britain, France and Spain all want to stop you. Pico-8 pixel art, my own tooling.",
       "engine": "Pico-8 + PicoLove (LÖVE)",
       "trailer": "",
       "embedUrl": "",
@@ -729,25 +696,22 @@
       "dates": "May-Jun 2025",
       "highlights": [
         "My role: solo. Design, code and pixel art",
-        "Started in Pico-8 on May 15, 2025. When the cart outgrew it, I extended PicoLove (a LÖVE-based Pico-8 runtime) and kept going",
-        "A full game design doc: factions, a procedural map, crew and reputation pressure, and multiple endings",
-        "Everything you see is hand-pixeled: captains, crews of different nations, ships, cargo, glyphs"
+        "Started in Pico-8 in May 2025. When the cart outgrew it, I extended PicoLove (a LÖVE-based Pico-8 runtime) and kept going",
+        "Every sprite is hand-pixeled: captains, crews, ships, cargo",
+        "Backed by a full design doc: factions, a procedural map, crew and reputation, multiple endings"
       ],
       "build": [
-        "About 6,500 lines of Lua split across 20 numbered modules (events, battle, map, cargo, ports, sailing, sailors, ships, UI, audio, dev tools)",
-        "A PowerShell build script stitches those modules into one Pico-8 cart and generates a manifest so errors point at the right file",
-        "A Python tool converts my PNG sprite sheet into Pico-8 graphics data, and another generates documentation from the code",
-        "A small launcher rebuilds and runs the game in LÖVE with one click",
-        "Patched PicoLove's API and added a glyph font",
-        "Dice-driven boarding fights, ship-to-ship combat, a node map, cargo, ports, weather and a dev menu",
-        "Demo scenes for each system (map, sailing, orders, transitions, progress bars) so I could tune them in isolation"
+        "A build script stitches the code modules into one Pico-8 cart",
+        "A Python tool turns my PNG sprite sheet into Pico-8 graphics data",
+        "Dice-driven boarding fights, ship combat, a node map, cargo and ports",
+        "Demo scenes for each system so I could tune them on their own"
       ]
     },
     {
       "id": "capture-the-king",
       "title": "Capture the King",
       "nickname": "Capture King",
-      "description": "A chess roguelike where your pieces earn extra moves and abilities, and your material is precious across an entire run. Think Slay the Spire, but the deck is also a chess army: start small, pick up pieces and cards, collect relics, and take on bosses.",
+      "description": "A chess roguelike where your pieces earn extra moves and abilities, and your army carries across a whole run. Think Slay the Spire, but the deck is also a chess army: pick up pieces and cards, collect relics, take on bosses.",
       "engine": "Love2D",
       "trailer": "",
       "embedUrl": "",
@@ -757,67 +721,67 @@
         "poster.jpg",
         {
           "f": "draft.jpg",
-          "t": "Capture the King: Draft phase: pick a card before each round",
+          "t": "Draft phase: pick a card before each round",
           "m": "In game"
         },
         {
           "f": "board.jpg",
-          "t": "Capture the King: An isometric board, with the match log on the right",
+          "t": "An isometric board, with the match log on the right",
           "m": "In game"
         },
         {
           "f": "cards-in-play.jpg",
-          "t": "Capture the King: Cards in play on the board",
+          "t": "Cards in play",
           "m": "In game"
         },
         {
           "f": "treasure.jpg",
-          "t": "Capture the King: Treasure: pick your reward",
+          "t": "Treasure: pick your reward",
           "m": "In game"
         },
         {
           "f": "collection.jpg",
-          "t": "Capture the King: The card collection",
+          "t": "The card collection",
           "m": "In game"
         },
         {
           "f": "map.jpg",
-          "t": "Capture the King: The run map: a Piece Maker node",
+          "t": "The run map, with a Piece Maker node",
           "m": "In game"
         },
         {
           "f": "victory.jpg",
-          "t": "Capture the King: Victory screen",
+          "t": "Victory screen",
           "m": "In game"
         },
         {
           "f": "warden.jpg",
-          "t": "Capture the King: Boss: Rook Warden",
+          "t": "Boss: Rook Warden",
           "m": "In game"
         },
         {
           "f": "class-pawn-mob.jpg",
-          "t": "Class select: Pawn Mob, four pawns guarding a monarch, with its starter deck of cards",
+          "t": "Class select: Pawn Mob, four pawns guarding a monarch",
           "m": "Screenshot"
         },
         {
           "f": "class-bishop.jpg",
-          "t": "Class select: Bishop Ascetic. Each class changes the army and the deck you start the run with",
+          "t": "Class select: Bishop Ascetic. Each class changes your army and your starting deck",
           "m": "Screenshot"
         },
         {
           "f": "run-map-live.jpg",
-          "t": "The run map: branching paths with node types, and a Run Info panel with act, relics and gold",
+          "t": "The run map: branching paths, plus act, relics and gold",
           "m": "Screenshot"
         },
         {
           "f": "piece-skins.jpg",
-          "t": "Piece skins: sprite sheets for each material, from bone and lava to foliage, plastic and wood",
+          "t": "Piece skins: bone, lava, foliage, plastic, wood",
           "m": "Art"
         },
         {
           "f": "board-sky.jpg",
-          "t": "The board floating in the clouds; boards come in different arenas",
+          "t": "The board floating in the clouds",
           "m": "Screenshot"
         },
         {
@@ -827,27 +791,27 @@
         },
         {
           "f": "board-walls.jpg",
-          "t": "Terrain on the board: blocks and obstacles in the way of your pieces",
+          "t": "Terrain: blocks and obstacles in the way of your pieces",
           "m": "Screenshot"
         },
         {
           "f": "board-editor.jpg",
-          "t": "The enemy-layout editor, for placing pieces and tuning encounters",
+          "t": "The enemy-layout editor",
           "m": "Tool"
         },
         {
           "f": "dev-console.jpg",
-          "t": "The in-game developer console, used to sandbox encounters against any boss",
+          "t": "The developer console, for testing against any boss",
           "m": "Screenshot"
         },
         {
           "f": "match.gif",
-          "t": "Capture the King: a match in motion",
+          "t": "A match in motion",
           "m": "In game"
         },
         {
           "f": "run.gif",
-          "t": "Capture the King: moving through a run",
+          "t": "Moving through a run",
           "m": "In game"
         }
       ],
@@ -863,19 +827,15 @@
         "Roguelike"
       ],
       "highlights": [
-        "My role: lead dev. 79 of roughly 104 commits are mine; one collaborator",
-        "Tens of thousands of lines of Lua, the biggest thing I've coded so far",
-        "Lots of content already: 60 cards, 38 relics, and 17 events",
-        "Branching procedural map, with class-based starting decks and piece layouts",
+        "My role: lead dev, with one collaborator",
+        "A branching run map, with class-based starting decks and piece layouts",
         "Written in Lua on Love2D, with Steam integration",
-        "Comes with its own enemy-layout editor, written in Python"
+        "Has its own enemy-layout editor, written in Python"
       ],
       "build": [
-        "Roughly 100 commits in four weeks (March 23 to April 19, 2026), working on it on 25 separate days",
-        "Tens of thousands of lines of Lua on Love2D: the card library alone is around 14,000 lines",
-        "Includes an in-game developer console, an automated tests folder, and a Python enemy-layout editor",
-        "Steam integration through luasteam",
-        "Terrain and tile rewards, relics, events and procedural map progression"
+        "Built in about four weeks, March to April 2026",
+        "Terrain, tile rewards, relics and events",
+        "An in-game developer console and automated tests"
       ],
       "dates": "Mar-Apr 2026"
     },
@@ -883,7 +843,7 @@
       "id": "cosmic-conductor",
       "title": "Cosmic Conductor",
       "nickname": "Cosmic Conductor",
-      "description": "A single-player card game about nudging newly found planets toward world peace, democracy and decent weather before time runs out. High-score chaser.",
+      "description": "A single-player card game about nudging newly found planets toward world peace, democracy and decent weather before time runs out. A high-score chaser.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -913,18 +873,15 @@
         "Godot"
       ],
       "highlights": [
-        "My role: solo. Every commit in the repo is mine",
-        "Designed around orbiting rings that can speed up, slow down or reverse each planet",
-        "Every planet tracks five stats: temperature, water, life, technology, society",
-        "About 3,000 lines of GDScript written in under two weeks (June 2023)"
+        "My role: solo",
+        "Orbiting rings that can speed up, slow down or reverse each planet",
+        "Every planet tracks temperature, water, life, technology and society",
+        "Made in about ten days, June 2023"
       ],
       "build": [
-        "Planets are procedural: appearance (colours, bands, patterns) comes from a script and shaders, and each planet has its own orbit effect",
-        "A ring manager moves planets on three orbit rings and can stop, slow or reverse them",
-        "Full card loop: deck, hand, card manager, rewards, upgrades and an in-game tutorial",
-        "Systems get generated names, and planets carry five stats with win and lose thresholds",
-        "Exported for desktop, HTML and Android (there's an APK in the project folder)",
-        "Started and shipped a playable build in about ten days, June 2023"
+        "Planets are procedural: colours, bands and patterns come from a script and shaders",
+        "A full card loop: deck, hand, rewards, upgrades and a tutorial",
+        "Builds for desktop, web and Android"
       ],
       "dates": "Jun 2023"
     },
@@ -932,7 +889,7 @@
       "id": "portal-wars",
       "title": "Portal Wars",
       "nickname": "Portal Wars",
-      "description": "A tactical card-and-tile game I designed as the lead designer on a contract in late 2021. Hero decks, terrain you reshape with cards, and a playable digital tabletop I built to test it.",
+      "description": "A tactical card-and-tile game I was lead designer on, on a contract in late 2021. Hero decks, terrain you reshape with cards, and a playable digital tabletop I built to test it.",
       "engine": "Tabletop Playground + Inkscape",
       "trailer": "",
       "embedUrl": "",
@@ -941,7 +898,7 @@
       "art": [
         {
           "f": "table.jpg",
-          "t": "Portal Wars: playtest table in Tabletop Playground",
+          "t": "Playtest table in Tabletop Playground",
           "m": "Playtest build"
         },
         {
@@ -951,37 +908,37 @@
         },
         {
           "f": "rules-board.jpg",
-          "t": "Rules explainer: the board",
+          "t": "Rules: the board",
           "m": "Rules design"
         },
         {
           "f": "rules-decks.jpg",
-          "t": "Rules explainer: the decks",
+          "t": "Rules: the decks",
           "m": "Rules design"
         },
         {
           "f": "rules-combat.jpg",
-          "t": "Rules explainer: combat deck",
+          "t": "Rules: the combat deck",
           "m": "Rules design"
         },
         {
           "f": "rules-magic.jpg",
-          "t": "Rules explainer: magic deck",
+          "t": "Rules: the magic deck",
           "m": "Rules design"
         },
         {
           "f": "rules-gear.jpg",
-          "t": "Rules explainer: gear deck",
+          "t": "Rules: the gear deck",
           "m": "Rules design"
         },
         {
           "f": "rules-terrain.jpg",
-          "t": "Rules explainer: terrain deck",
+          "t": "Rules: the terrain deck",
           "m": "Rules design"
         },
         {
           "f": "card-designer.jpg",
-          "t": "The Card Designer form: fill it in and a finished card comes out",
+          "t": "The Card Designer form. Fill it in and a finished card comes out",
           "m": "Card pipeline"
         },
         {
@@ -991,7 +948,7 @@
         },
         {
           "f": "starter-decks.jpg",
-          "t": "Starter decks laid out, generated from the spreadsheet",
+          "t": "Starter decks, generated from the spreadsheet",
           "m": "Card pipeline"
         },
         {
@@ -1011,37 +968,37 @@
         },
         {
           "f": "playmat.jpg",
-          "t": "The playmat close up",
+          "t": "The playmat up close",
           "m": "Playtest build"
         },
         {
           "f": "rules-four-stats.jpg",
-          "t": "Rules explainer: your character has four stats, health, strength, mana and gear",
+          "t": "Rules: your character has four stats: health, strength, mana and gear",
           "m": "Design notes"
         },
         {
           "f": "rules-card-anatomy.jpg",
-          "t": "Rules explainer: anatomy of a card, labelled",
+          "t": "Rules: anatomy of a card",
           "m": "Design notes"
         },
         {
           "f": "rules-movement.jpg",
-          "t": "Rules explainer: an example of how a movement card reads on the board",
+          "t": "Rules: how a movement card reads on the board",
           "m": "Design notes"
         },
         {
           "f": "rules-damage.jpg",
-          "t": "Rules explainer: weapon templates show the squares a hit lands on",
+          "t": "Rules: weapon templates show where a hit lands",
           "m": "Design notes"
         },
         {
           "f": "rules-orb.jpg",
-          "t": "Rules explainer: the orb in the middle of the board, and who gets to pick it up",
+          "t": "Rules: the orb in the middle of the board, and who gets to pick it up",
           "m": "Design notes"
         },
         {
           "f": "rules-ending.jpg",
-          "t": "Rules explainer: the game ends after round 10, and whoever holds the orb wins",
+          "t": "Rules: the game ends after round 10, and whoever holds the orb wins",
           "m": "Design notes"
         }
       ],
@@ -1061,26 +1018,23 @@
       ],
       "highlights": [
         "My role: lead designer on a contract",
-        "I designed the rules and wrote them up as illustrated explainers: board, decks, combat, magic, gear, terrain",
-        "I built a card pipeline: a form collects each card's details and fills an Inkscape template, so cards come out finished and balance changes ripple through at once",
+        "I wrote the rules as an illustrated rulebook, so new players can learn from pictures instead of paragraphs",
+        "I built a card pipeline: a form fills an Inkscape template, so cards come out finished and balance changes ripple through at once",
         "I built a playable version in Tabletop Playground so the design could be playtested, not just described",
-        "Hero starter decks, boards, a pitching guide, a mobile mockup, and critique notes I iterated from",
-        "The contract came out of pitching my cyberpunk card game, Kernel Panik, which became Portal Wars",
-        "Wrote the rules as a 44-slide visual rulebook so new players could learn from pictures instead of paragraphs"
+        "The contract came out of pitching my cyberpunk card game, Kernel Panik, which became Portal Wars"
       ],
       "build": [
-        "Rules: board, portals and the orb, movement, the card decks (combat, magic, gear, terrain, generic), win conditions",
-        "Card anatomy and templates: stats, rules text, icons, large-center and small-center layouts",
+        "Rules: the board, portals and the orb, movement, five card decks, win conditions",
         "Card Designer form to Inkscape template to finished cards, with spreadsheet-driven starter decks",
         "Playtest tooling: decks, boards and deck boxes set up in Tabletop Playground",
-        "Worked through critique notes and iterated through December 2021"
+        "Iterated on critique notes through December 2021"
       ]
     },
     {
       "id": "doomscroll",
       "title": "Doomscroll",
       "nickname": "Doomscroll",
-      "description": "A Cold War CRPG in sepia isometric 2D, inspired by Fallout, Papers, Please and Disco Elysium. You inspect papers, build a character from a 20-skill system, and get through a bleak alternate 20th century. It stayed a prototype and a pitch deck.",
+      "description": "A Cold War CRPG in sepia isometric 2D, inspired by Fallout, Papers, Please and Disco Elysium. You inspect papers, build a character and get through a bleak alternate 20th century. It stayed a prototype and a pitch deck.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -1089,47 +1043,47 @@
       "art": [
         {
           "f": "title.jpg",
-          "t": "Title screen from the first week of the build, January 2022",
+          "t": "Title screen from the first week, January 2022",
           "m": "Screenshot"
         },
         {
           "f": "iso-test.jpg",
-          "t": "The isometric test scene: a 3D character rendered into 2D sprites, lit with real-time 2D lighting",
+          "t": "The test scene: a 3D character rendered into 2D sprites, lit with real-time 2D lighting",
           "m": "Screenshot"
         },
         {
           "f": "iso-rig.jpg",
-          "t": "My diagram of the sprite pipeline: put a 3D model on a rig, photograph it from camera angles around it, pack the frames into sprite sheets and recolour to a palette",
+          "t": "My diagram of the sprite pipeline: rig a 3D model, photograph it from every angle, pack the frames, recolour",
           "m": "Design notes"
         },
         {
           "f": "skill-tree.jpg",
-          "t": "The skill tree: main stats feed pure skills, which combine into more specific skills",
+          "t": "The skill tree: main stats feed pure skills, which combine into more specific ones",
           "m": "Design notes"
         },
         {
           "f": "passports.jpg",
-          "t": "Document inspection art: two Soviet-style passports to compare for inconsistencies",
+          "t": "Document inspection: two Soviet-style passports to compare",
           "m": "Art"
         },
         {
           "f": "character-sheet.gif",
-          "t": "Character sheet: five stat groups, each with its own skills, and points to spend",
+          "t": "Character sheet: five stat groups, each with its own skills",
           "m": "Gameplay GIF"
         },
         {
           "f": "isometric-room.gif",
-          "t": "Walking an isometric room and reading a sign through the dialogue box",
+          "t": "Walking an isometric room and reading a sign",
           "m": "Gameplay GIF"
         },
         {
           "f": "wristwatch.gif",
-          "t": "The wristwatch UI, tied to a game clock whose speed can be scaled up and down",
+          "t": "The wristwatch UI, tied to a game clock you can speed up",
           "m": "Gameplay GIF"
         },
         {
           "f": "doc-inspector.gif",
-          "t": "The document inspector, for checking papers closely",
+          "t": "The document inspector",
           "m": "Gameplay GIF"
         },
         {
@@ -1160,27 +1114,22 @@
       "dates": "Jan-Mar 2022",
       "highlights": [
         "My role: solo. Design, code, art and the pitch",
-        "Written up as a 17-slide pitch deck: the hook, the loop, the world and the art direction",
-        "Character system with 5 stat groups and 20 skills, each with its own icon",
-        "Document inspection: spotting what's wrong with a passport is a skill check, not just a puzzle",
-        "Built in early 2022, January to March by the file dates",
+        "Document inspection is a skill check, not just a puzzle",
+        "Built January to March 2022, going by the file dates",
         "Never shipped. The pitch deck and the render pipeline are what I'd still show someone"
       ],
       "build": [
-        "About 1,800 lines of GDScript and 37 scenes in a Godot project",
-        "A 3D-to-2D render pipeline: a Blender character rig photographed from eight camera angles, packed into sprite sheets and recoloured to a palette",
-        "Game clock that drives a wristwatch UI, a day-night cycle with 2D lighting, and a time scale you can speed up for testing",
-        "Inventory with a grid backpack, equipment slots and drag and drop, plus an item database",
-        "Character sheet and Dialogic-driven dialogue",
-        "Lockpicking, a document inspector, a stacked-sprite car for the driving test, and a save/load screen",
-        "Devlogs and GIFs made along the way, so the work was visible while it was being built"
+        "A render pipeline: a Blender character rig photographed from eight angles, packed into sprite sheets and recoloured to a palette",
+        "A game clock that drives a wristwatch UI and a day-night cycle with 2D lighting",
+        "A grid inventory, a character sheet and Dialogic dialogue",
+        "Lockpicking, a document inspector, and a stacked-sprite car for the driving test"
       ]
     },
     {
       "id": "kernel-panik",
       "title": "Kernel Panik",
       "nickname": "Kernel Panik",
-      "description": "A cyberpunk card game about a heist that goes wrong. Two players grab the bag and race for the elevator before the building locks down. The card game is what I pitched to land the Portal Wars design contract, and I later tried to turn it into a 3D multiplayer game in Godot.",
+      "description": "A cyberpunk card game about a heist gone wrong. Two players grab the bag and race for the elevator before the building locks down. I pitched this card game to land the Portal Wars design contract, and later tried to turn it into a 3D multiplayer game in Godot.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -1189,17 +1138,17 @@
       "art": [
         {
           "f": "rulebook-cover.jpg",
-          "t": "The first-edition rulebook, \"The Cyberpunk Card Game of the Near Future\"",
+          "t": "The first-edition rulebook, The Cyberpunk Card Game of the Near Future",
           "m": "Design notes"
         },
         {
           "f": "card-back.jpg",
-          "t": "Card back for the card game",
+          "t": "The card back",
           "m": "Art"
         },
         {
           "f": "cam-drone.jpg",
-          "t": "A gear card: Cam Drone. If an enemy ends their turn in its move range, steal a card from their hand",
+          "t": "A gear card: Cam Drone steals a card from an enemy who ends their turn in its range",
           "m": "Art"
         },
         {
@@ -1209,32 +1158,32 @@
         },
         {
           "f": "board-layout.jpg",
-          "t": "Board layout: a grid with hands, stat tracks and four decks",
+          "t": "The board: a grid with hands, stat tracks and four decks",
           "m": "Design notes"
         },
         {
           "f": "rulebook-start.jpg",
-          "t": "Rulebook: game start, turn and round progression, and what happens at round 10",
+          "t": "The rulebook: turns, rounds, and what happens at round 10",
           "m": "Design notes"
         },
         {
           "f": "tabletop-sim.jpg",
-          "t": "Testing on a virtual tabletop with the card templates",
+          "t": "Testing on a virtual tabletop",
           "m": "Screenshot"
         },
         {
           "f": "the-bag.jpg",
-          "t": "The Bag, the objective you grab and carry to the elevator, on the 3D table",
+          "t": "The Bag, the thing you grab and carry to the elevator, on the 3D table",
           "m": "Screenshot"
         },
         {
           "f": "godot-board.jpg",
-          "t": "Years later: the 3D Godot version, with an isometric board, a hand of cards and operators",
+          "t": "Years later: the 3D Godot version",
           "m": "Screenshot"
         },
         {
           "f": "pathfinding.gif",
-          "t": "A* pathfinding across the 3D board",
+          "t": "Pathfinding across the 3D board",
           "m": "Gameplay GIF"
         },
         {
@@ -1260,27 +1209,22 @@
       "dates": "2021, then Jan-Feb 2023",
       "highlights": [
         "My role: designer and developer, start to finish",
-        "The card game version is the one I pitched to get the Portal Wars design contract, and it became that game",
-        "The pitch angle: a hero shooter where you don't play as the hero, mixing turn-based tactics with a living card game, with drafting inspired by auto-battlers",
-        "First-edition rulebook, card templates, boards and spreadsheets of card data, all tested on a virtual tabletop",
-        "Built around a ten-round clock: at round ten, Kernel Panic hits and the building locks down",
-        "Years later I took a run at a 3D digital version in Godot, with Mixamo characters",
-        "The digital version stalled in the prototype stage"
+        "The card version is the one I pitched to get the Portal Wars contract, and it became that game",
+        "The pitch: a hero shooter where you don't play the hero, mixing turn-based tactics with a card game",
+        "Years later I tried a 3D version in Godot with Mixamo characters. It stalled at prototype"
       ],
       "build": [
-        "About 3,600 lines of GDScript across 31 scenes in the Godot version",
-        "Multiplayer networking, a grid maker for the board, A* path maker and a camera built around the grid",
-        "Hand manager and turn queue, so each player plans actions and they play out together",
-        "Spreadsheet-driven card data: character, weapons, environment, generic and win-condition cards",
-        "Idea doc with mechanics, archetypes and deck types, then a rulebook built from it",
-        "Dev videos recorded from mid January to mid February 2023, as the build came together"
+        "A ten-round clock: at round ten, Kernel Panic hits and the building locks down",
+        "First-edition rulebook, card templates and boards, tested on a virtual tabletop",
+        "Card data lived in spreadsheets",
+        "The Godot version had multiplayer, pathfinding on a grid board, and a turn queue where everyone plans first and then it all plays out"
       ]
     },
     {
       "id": "cradle-to-grave",
       "title": "Cradle to Grave",
       "nickname": "Cradle to Grave",
-      "description": "A puzzle platformer where every step ages you. A baby crawls, an adult jumps and carries, an elder can use keys, and a spirit passes through walls. Get everyone to the exit without leaving anyone behind. Made for the GMTK Game Jam in July 2023. It works. It wasn't fun, and that's the honest summary.",
+      "description": "A puzzle platformer where every step ages you. A baby crawls, an adult jumps and carries, an elder uses keys, and a spirit passes through walls. Get everyone to the exit. Made for the GMTK Game Jam in July 2023. It works, but it wasn't fun.",
       "engine": "Godot",
       "trailer": "",
       "embedUrl": "",
@@ -1289,12 +1233,12 @@
       "art": [
         {
           "f": "design-doc.jpg",
-          "t": "The original design sketch: guide everyone to the exit, and every step ages you from baby to adult to elder",
+          "t": "The original design sketch: guide everyone to the exit, and every step ages you",
           "m": "Design notes"
         },
         {
           "f": "design-doc-2.jpg",
-          "t": "Storyboard of what each life stage can do: babies crawl, adults jump and carry, elders open locks, spirits pass through walls",
+          "t": "Storyboard of each life stage: babies crawl, adults jump and carry, elders open locks, spirits pass through walls",
           "m": "Design notes"
         },
         {
@@ -1309,12 +1253,12 @@
         },
         {
           "f": "tutorial.gif",
-          "t": "The tutorial prompts teach the aging rule as you walk",
+          "t": "Tutorial prompts teach the aging rule as you walk",
           "m": "Gameplay GIF"
         },
         {
           "f": "scoring.gif",
-          "t": "Scoring: each life stage that reaches the exit is worth different points",
+          "t": "Scoring: each life stage that reaches the exit scores differently",
           "m": "Gameplay GIF"
         }
       ],
@@ -1334,28 +1278,25 @@
       "dates": "Jul 2023",
       "highlights": [
         "Made for the GMTK Game Jam, July 2023",
-        "A single rule drives everything: moving ages you, and each age has its own abilities",
-        "Planned on paper first, with a design sketch and a storyboard of every life stage",
-        "Honest verdict: it works, and it wasn't fun",
-        "It's no longer online, so this page is the record"
+        "One rule drives everything: moving ages you, and each age can do different things",
+        "Planned on paper first, with a storyboard of every life stage",
+        "Honest verdict: it works, and it wasn't fun. It's no longer online, so this page is the record"
       ],
       "build": [
-        "About 1,000 lines of GDScript across 30 scenes in Godot",
-        "A platformer controller with separate characters for each life stage, and a character manager that swaps and ages them",
-        "Level manager, keys and doors, spawner and exit logic",
-        "Pixel palette from Lospec, so the whole game stays in a four-colour look",
-        "Exports for Windows and the web"
+        "A separate character for each life stage, and a manager that ages them",
+        "Keys, doors and exit logic",
+        "Pixel palette from Lospec"
       ]
     }
   ],
   "featured": [
     {
       "id": "capture-the-king",
-      "why": "The newest one, and the biggest thing I've coded: a chess roguelike in tens of thousands of lines of Lua"
+      "why": "The newest one: a chess roguelike where the deck is also an army"
     },
     {
       "id": "slenderwave",
-      "why": "Shipped, written up by Dread Central and played by a bunch of YouTubers"
+      "why": "Shipped, written up by Dread Central and played by a few YouTubers"
     },
     {
       "id": "glark-vs-gooblins",

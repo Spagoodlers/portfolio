@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261220').then((r) => r.json()),
-      fetch('content.json?v=20261220').then((r) => r.json()),
+      fetch('projects.json?v=20261221').then((r) => r.json()),
+      fetch('content.json?v=20261221').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -117,8 +117,8 @@
       <p class="pd-copy-row"><button class="pd-copy" id="pd-copy" type="button">Copy link to this game</button></p>
       ${role ? `<p class="pd-role"><b>My role</b> ${esc(role)}</p>` : ''}
       <p class="pd-desc">${esc(p.description)}</p>
-      ${notes.length ? `<h3 class="pd-sub">Good to know</h3><ul class="notes">${notes.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
-      ${p.build && p.build.length ? `<h3 class="pd-sub">Under the hood</h3><ul class="notes build">${p.build.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+      ${notes.length ? `<h3 class="pd-sub">Highlights</h3><ul class="notes">${notes.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
+      ${p.build && p.build.length ? `<h3 class="pd-sub">How it works</h3><ul class="notes build">${p.build.map((h) => `<li>${esc(h)}</li>`).join('')}</ul>` : ''}
       ${p.skills && p.skills.length ? `<ul class="tags small">${p.skills.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
       ${p.trailer ? `<h3 class="pd-sub">Trailer</h3><div class="pd-frame"><iframe data-src="${esc(p.trailer)}" title="${esc(p.title)} trailer" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div><p class="yt-fallback"><a href="${esc(watchUrl(p.trailer))}" target="_blank" rel="noopener">Not loading? Watch it on YouTube →</a></p>` : ''}
       ${p.press && p.press.length ? `<h3 class="pd-sub">In the press</h3><ul class="notes press">${p.press.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> <span class="src">${esc(x.source)}</span></li>`).join('')}</ul>` : ''}
