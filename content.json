@@ -119,84 +119,105 @@
     {
       "id": "BPsD11MwLN0",
       "title": "Vampire Special Order (Gameplay Trailer)",
-      "cat": "games"
+      "cat": "games",
+      "note": "Gameplay trailer I cut and graded for the game."
     },
     {
       "id": "y2txg-be-hk",
       "title": "Vampire Special Order (Cinematic Trailer)",
-      "cat": "games"
+      "cat": "games",
+      "note": "Cinematic trailer I cut and graded for the game."
     },
     {
       "id": "6nDsq7pvp4o",
       "title": "Delver of the Depths",
-      "cat": "games"
+      "cat": "games",
+      "note": "Trailer for my browser game."
     },
     {
       "id": "L7BgdorTgSU",
       "title": "Slenderwave & The Eight Vibez (Teaser Trailer)",
-      "cat": "games"
+      "cat": "games",
+      "note": "Teaser for the vaporwave horror game."
     },
     {
       "id": "-DYsB1mvOew",
       "title": "Endless Runner - GMTK 2021 Game Jam Submission",
-      "cat": "games"
+      "cat": "games",
+      "note": "My GMTK 2021 jam game. The itch page calls it Vendless Runner."
     },
     {
       "id": "m1yPuFXSxTE",
       "title": "Station Lockdown",
-      "cat": "games"
+      "cat": "games",
+      "note": "A sci-fi 3D animation I made while learning Blender."
     },
     {
       "id": "EtjpxY-1ebo",
       "title": "Painting Timelapse #1",
-      "cat": "art"
+      "cat": "art",
+      "note": "A digital painting, sped up."
     },
     {
       "id": "p8MTav31zmo",
       "title": "Painting Timelapse #2",
-      "cat": "art"
+      "cat": "art",
+      "note": "Another digital painting, sped up."
     },
     {
       "id": "zNaghjXgjR0",
       "title": "Indie Darlings - YouTube Channel Intro",
-      "cat": "art"
+      "cat": "art",
+      "note": "A channel intro I made."
     },
     {
       "id": "nalaJPbhx60",
       "title": "CupVHSFilter",
-      "cat": "more"
+      "cat": "more",
+      "note": "The Slenderwave loading screen: a Blender render I ran through a video editor with a cheesy VHS filter."
     },
     {
       "id": "L78E5NWOj1E",
       "title": "Masks of Nyarlathotep - London - Campaign Intro",
-      "cat": "tabletop"
+      "cat": "tabletop",
+      "note": "Intro I cut for the London chapter of my campaign."
     },
     {
       "id": "Xp0LNSeuvTs",
       "title": "Masks of Nyarlathotep - NYC - Campaign Intro",
-      "cat": "tabletop"
+      "cat": "tabletop",
+      "note": "Intro I cut for the New York chapter."
     },
     {
       "id": "TT3rzfNWUaU",
       "title": "Masks of Nyarlathotep - Peru - Campaign Intro",
-      "cat": "tabletop"
+      "cat": "tabletop",
+      "note": "Intro I cut for the Peru chapter."
     },
     {
       "id": "7vg5fUu2HJc",
       "title": "Call of Cthulhu - Vermonters (TTRPG Intro)",
-      "cat": "tabletop"
+      "cat": "tabletop",
+      "note": "Intro I cut for a Call of Cthulhu game."
     },
     {
       "id": "ur5fI1OpU9I",
       "title": "Cyberpunk Red on VTT (Preview)",
-      "cat": "tabletop"
+      "cat": "tabletop",
+      "note": "Preview of a Cyberpunk Red game on a virtual tabletop."
     }
   ],
   "repos": [
     {
+      "name": "art_and_cyrus",
+      "lang": "GDScript",
+      "desc": "Source for Art and Cyrus, a Godot Wild Jam 53 game.",
+      "url": "https://github.com/New-Shape-Studios/art_and_cyrus"
+    },
+    {
       "name": "moonsync",
       "lang": "Python",
-      "desc": "Syncs .po translation files with Calibre, for MoonRead+ readers.",
+      "desc": "Syncs reading positions between Calibre and Moon+ Reader (the .po files).",
       "stars": 4
     },
     {

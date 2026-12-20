@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261224" />
+  <link rel="stylesheet" href="styles.css?v=20261226" />
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -87,10 +87,10 @@
             <div class="facts" id="status">
               <h3>The short version</h3>
               <ul>
-                <li><b data-count="games">0</b> games released</li>
-                <li><b data-count="protos">0</b> prototypes</li>
-                <li><b data-count="videos">0</b> videos</li>
-                <li><b data-count="art">0</b> paintings &amp; renders</li>
+                <li><b data-count="games">7</b> games released</li>
+                <li><b data-count="protos">12</b> prototypes</li>
+                <li><b data-count="videos">15</b> videos</li>
+                <li><b data-count="art">19</b> paintings &amp; renders</li>
               </ul>
             </div>
           </aside>
@@ -191,13 +191,14 @@
       <div class="wrap">
         <h2 class="heading">Games</h2>
         <p class="sub">Shipped and unshipped games, mixed together. Open one for screenshots and how it works.</p>
-        <div class="start" id="start-here" hidden></div>
+        <div class="start" id="start-here"><!--prerender:start--><h3 class="start-title">If you only open three</h3><div class="start-row"><button class="start-card" data-id="capture-the-king" aria-label="Open Capture the King"><span class="start-pic"><img loading="lazy" src="media/capture-the-king/banner.jpg" alt="" /></span><span class="start-text"><b>Capture the King</b><span>The newest one: a chess roguelike where the deck is also an army</span></span></button><button class="start-card" data-id="delver-of-the-depths" aria-label="Open Delver of the Depths"><span class="start-pic"><img loading="lazy" src="media/delver-of-the-depths/title.jpg" alt="" /></span><span class="start-text"><b>Delver of the Depths</b><span>Stark black-and-white, free to play in your browser</span></span></button><button class="start-card" data-id="spectral-post" aria-label="Open Spectral Post"><span class="start-pic"><img loading="lazy" src="media/spectral-post/banner.jpg" alt="" /></span><span class="start-text"><b>Spectral Post</b><span>Crazy Taxi style deliveries, but the customers are ghosts</span></span></button></div><!--/prerender:start--></div>
         <div class="chips" id="game-filters" role="group" aria-label="Filter games">
           <button class="chip is-on" data-filter="all">All</button>
           <button class="chip" data-filter="released">Released</button>
           <button class="chip" data-filter="prototype">Prototypes</button>
         </div>
         <div id="game-grid" class="game-grid"></div>
+        <!--prerender:games--><noscript><ul><li><b>Capture the King</b> (LÖVE, Mar-Apr 2026): A chess roguelike where your pieces earn extra moves and abilities, and your army carries across a whole run. Think Slay the Spire, but the deck is also a chess army: pick up pieces and cards, collect relics, take on bosses. </li><li><b>1799: Marin Corsair</b> (Pico-8 + PicoLove (LÖVE), May-Jun 2025): An Age of Sail roguelike in the spirit of FTL. It&#x27;s 1799, you&#x27;re a French-aligned corsair, and you have to get news of the Nile to Havana while Britain, France and Spain all want to stop you. Pico-8 pixel art, my own tooling. </li><li><b>Glark Island</b> (Godot, Feb-Mar 2024): A Chao-like glark horse racer. You breed and look after glarks on an island full of minigames. </li><li><b>Glark vs Gooblins</b> (Pico-8, Oct 2023): A small top-down arena crawler in Pico-8. Clear rooms, grab gear and see how long Glark lasts against the Gooblins. You can play it right here. <a href="https://spagoodlers.itch.io/glark-vs-gooblins">itch.io</a></li><li><b>Fortune&#x27;s Favors</b> (Godot, Oct 2023): A narrative point-and-click where you&#x27;re a conman intruding on the execution of a will. But maybe you&#x27;re family after all? </li><li><b>Cradle to Grave</b> (Godot, Jul 2023): A puzzle platformer where every step ages you. A baby crawls, an adult jumps and carries, an elder uses keys, and a spirit passes through walls. Get everyone to the exit. Made for the GMTK Game Jam in July 2023. It works, but it wasn&#x27;t fun. </li><li><b>Idle Bouncy Ball Simulator</b> (Godot, Jun 2023): An idle game about satisfying physics, big numbers, and watching a ball do its thing. <a href="https://spagoodlers.itch.io/idle-bouncy-ball-simulator">itch.io</a></li><li><b>Cosmic Conductor</b> (Godot, Jun 2023): A single-player card game about nudging newly found planets toward world peace, democracy and decent weather before time runs out. A high-score chaser. </li><li><b>Mythos Trail</b> (Godot, Apr-May 2023): Oregon Trail meets cosmic horror. You lead a party of survivors across a procedurally generated US, through ten years of fog, managing food, health, sanity and some very questionable decisions. It all plays out on an old terminal inside a bunker. </li><li><b>Kernel Panik</b> (Godot, 2021, then Jan-Feb 2023): A cyberpunk card game about a heist gone wrong. Two players grab the bag and race for the elevator before the building locks down. I pitched this card game to land the Portal Wars design contract, and later tried to turn it into a 3D multiplayer game in Godot. </li><li><b>Art and Cyrus</b> (Godot, Jan 2023): A moody top-down sci-fi game aboard a ship. It opens with androids putting two generations of human workers out of a job. Made for a game jam. <a href="https://spagoodlers.itch.io/godot-wild-jam-53-game">itch.io</a> <a href="https://github.com/New-Shape-Studios/art_and_cyrus">source</a></li><li><b>Spectral Post</b> (Godot, Dec 2022): Crazy Taxi style frantic delivery, on an island of friendly ghosts who need their parcels moved around. </li><li><b>Delver of the Depths</b> (Godot, May 2022): A stark black-and-white game about going down. Set up your rooms, hit Delve, and see how far the depths let you get. Free to play in your browser. <a href="https://spagoodlers.itch.io/delver-of-the-depths">itch.io</a></li><li><b>Corgi Cannoneer</b> (Godot, Apr 2022): A physics shoot-em-up where you&#x27;re an energetic corgi dragging a wagon full of weapons. </li><li><b>Vampire Special Order</b> (RPG Maker V, Mar 2022): A vampire pizzeria story. You start your training at Papa Dave&#x27;s Poppin&#x27; Pizzeria, where the special orders are things like 1 L blood and 1 L diet blood. Made with Doc Karl under New Shape Studios. <a href="https://dockarl.itch.io/vampire-special-order">itch.io</a></li><li><b>Doomscroll</b> (Godot, Jan-Mar 2022): A Cold War CRPG in sepia isometric 2D, inspired by Fallout, Papers, Please and Disco Elysium. You inspect papers, build a character and get through a bleak alternate 20th century. It stayed a prototype and a pitch deck. </li><li><b>Portal Wars</b> (Tabletop Playground + Inkscape, Nov-Dec 2021): A tactical card-and-tile game I was lead designer on, on a contract in late 2021. Hero decks, terrain you reshape with cards, and a playable digital tabletop I built to test it. </li><li><b>Slenderwave &amp; The Eight Vibez</b> (Unreal Engine 4, Aug 2021): A vaporwave horror game set in a neon arcade, all VHS static. Doc Karl and I made it for the Vaporwave Horror Jam. <a href="https://dockarl.itch.io/slenderwave-and-the-eight-vibez">itch.io</a></li><li><b>Vendless Runner</b> (Unreal Engine 4, 2021): My GMTK Game Jam 2021 entry (the jam title was Endless Runner). You run down a striped hallway while the score, speed and BPM keep climbing. <a href="https://spagoodlers.itch.io/vendless">itch.io</a></li></ul></noscript><!--/prerender:games-->
       </div>
     </section>
 
@@ -302,6 +303,6 @@
     </figure>
   </dialog>
 
-  <script src="script.js?v=20261224"></script>
+  <script src="script.js?v=20261226"></script>
 </body>
 </html>

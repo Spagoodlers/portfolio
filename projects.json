@@ -5,7 +5,7 @@
       "title": "Slenderwave & The Eight Vibez",
       "nickname": "Slenderwave",
       "description": "A vaporwave horror game set in a neon arcade, all VHS static. Doc Karl and I made it for the Vaporwave Horror Jam.",
-      "engine": "Unreal Engine",
+      "engine": "Unreal Engine 4",
       "trailer": "https://www.youtube.com/embed/L7BgdorTgSU",
       "mediaPath": "media/slenderwave/",
       "banner": "arcade2.jpg",
@@ -23,7 +23,7 @@
       "skills": [
         "Narrative Design",
         "Horror Design",
-        "Unreal Engine"
+        "Unreal Engine 4"
       ],
       "highlights": [
         "My role: environments, levels, and getting it running in Unreal. Made with Doc Karl",
@@ -70,7 +70,7 @@
       "title": "Vendless Runner",
       "nickname": "Vendless Runner",
       "description": "My GMTK Game Jam 2021 entry (the jam title was Endless Runner). You run down a striped hallway while the score, speed and BPM keep climbing.",
-      "engine": "Unreal Engine",
+      "engine": "Unreal Engine 4",
       "trailer": "https://www.youtube.com/embed/-DYsB1mvOew",
       "mediaPath": "media/endless-runner/",
       "banner": "banner.jpg",
@@ -88,7 +88,7 @@
       "skills": [
         "Game Jam",
         "Rapid Prototyping",
-        "Unreal Engine"
+        "Unreal Engine 4"
       ],
       "embedUrl": "",
       "highlights": [
@@ -98,7 +98,7 @@
       "dates": "2021",
       "build": [
         "Everything speeds up as you run, and there's a slow-mo meter in the HUD",
-        "Built in Unreal Engine"
+        "Built in Unreal Engine 4"
       ]
     },
     {
@@ -106,7 +106,7 @@
       "title": "Glark vs Gooblins",
       "nickname": "Glark vs Gooblins",
       "description": "A small top-down arena crawler in Pico-8. Clear rooms, grab gear and see how long Glark lasts against the Gooblins. You can play it right here.",
-      "engine": "Pico8",
+      "engine": "Pico-8",
       "trailer": "",
       "embedUrl": "media/glark-vs-gooblins/index.html",
       "mediaPath": "media/glark-vs-gooblins/",
@@ -344,8 +344,8 @@
   "prototypes": [
     {
       "id": "corgi-canoneer",
-      "title": "Corgi Canoneer",
-      "nickname": "Corgi Canoneer (Bullet HECK)",
+      "title": "Corgi Cannoneer",
+      "nickname": "Corgi Cannoneer (Bullet HECK)",
       "description": "A physics shoot-em-up where you're an energetic corgi dragging a wagon full of weapons.",
       "engine": "Godot",
       "trailer": "",
@@ -428,7 +428,7 @@
     },
     {
       "id": "fortunes-favors",
-      "title": "Fortunes Favors",
+      "title": "Fortune's Favors",
       "nickname": "Fortunes",
       "description": "A narrative point-and-click where you're a conman intruding on the execution of a will. But maybe you're family after all?",
       "engine": "Godot",
@@ -712,7 +712,7 @@
       "title": "Capture the King",
       "nickname": "Capture King",
       "description": "A chess roguelike where your pieces earn extra moves and abilities, and your army carries across a whole run. Think Slay the Spire, but the deck is also a chess army: pick up pieces and cards, collect relics, take on bosses.",
-      "engine": "Love2D",
+      "engine": "LÖVE",
       "trailer": "",
       "embedUrl": "",
       "mediaPath": "media/capture-the-king/",
@@ -775,11 +775,6 @@
           "m": "Screenshot"
         },
         {
-          "f": "piece-skins.jpg",
-          "t": "Piece skins: bone, lava, foliage, plastic, wood",
-          "m": "Art"
-        },
-        {
           "f": "board-sky.jpg",
           "t": "The board floating in the clouds",
           "m": "Screenshot"
@@ -803,6 +798,91 @@
           "f": "dev-console.jpg",
           "t": "The developer console, for testing against any boss",
           "m": "Screenshot"
+        },
+        {
+          "f": "sprites/knight-every-material.jpg",
+          "t": "The same knight in twenty materials, all rendered from one 3D set",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-plastic.jpg",
+          "t": "Sprite sheets: black and white plastic. Six pieces, four camera angles each, rendered in Blender",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-marble.jpg",
+          "t": "Sprite sheets: white marble and white fragile",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-alien-cow.jpg",
+          "t": "Sprite sheets: alien and cow",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-ornament-lava.jpg",
+          "t": "Sprite sheets: a red Christmas ornament and flaming cracked tiles",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-leather-bone.jpg",
+          "t": "Sprite sheets: black leather and bone",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-oak-gold.jpg",
+          "t": "Sprite sheets: oak and gold",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-burned-caution.jpg",
+          "t": "Sprite sheets: burned and caution tape",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-leaves-purple.jpg",
+          "t": "Sprite sheets: forest leaves and purple plastic",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-rainbow-glass.jpg",
+          "t": "Sprite sheets: rainbow edge and translucent plastic",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/sheet-clear.jpg",
+          "t": "Sprite sheets: black and white transparent plastic",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/four-angles.jpg",
+          "t": "Every piece is rendered from four angles",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/terrain-props.jpg",
+          "t": "Terrain props that sit on the board: beach ball, boulder, candelabra, chest, column, fountain, golf ball, vase",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/tiles-a.jpg",
+          "t": "Board tile sheets: black plastic, white plastic, caution tape and cloud",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/tiles-b.jpg",
+          "t": "Board tile sheets: the goal tile, grass, honey and water",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/hologram-queen.gif",
+          "t": "A hologram material, animated: the queen, one render per frame",
+          "m": "Tech art"
+        },
+        {
+          "f": "sprites/water-tiles.gif",
+          "t": "The water tile, animated across 24 frames",
+          "m": "Tech art"
         },
         {
           "f": "match.gif",
@@ -829,11 +909,12 @@
       "highlights": [
         "My role: lead dev, with one collaborator",
         "A branching run map, with class-based starting decks and piece layouts",
-        "Written in Lua on Love2D, with Steam integration",
-        "Has its own enemy-layout editor, written in Python"
+        "Written in Lua on LÖVE, with Steam integration",
+        "Every piece is rendered in Blender, in 20 or so materials and from four angles, then packed into sprite sheets (gallery below)",
+        "Has its own enemy-layout editor, written in Python",
+        "Built in about four weeks, March to April 2026"
       ],
       "build": [
-        "Built in about four weeks, March to April 2026",
         "Terrain, tile rewards, relics and events",
         "An in-game developer console and automated tests"
       ],

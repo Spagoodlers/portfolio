@@ -426,3 +426,9 @@ main {
 
 .heading + .log { margin-top: 20px; }
 @media (pointer: coarse) { .video h3 a { padding: 11px 0; min-height: 44px; } .video h3 { padding-top: 0; } }
+
+/* ---------- Round 2 review fixes ---------- */
+.tabs { scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.badge.press { background: #efe6ff; color: #4d3a7d; }
+.video .note-line { margin: 0; padding: 0 14px 12px; font-size: .84rem; color: var(--soft); line-height: 1.35; }

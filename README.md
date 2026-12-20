@@ -46,3 +46,7 @@ Pushing to `main` deploys to GitHub Pages through the workflow in `.github/workf
 The pushpins (`media/textures/pin-*.png`) are cut from a photograph, "Push-pin.jpg" by Xiaopihar on Wikimedia Commons, licensed CC BY-SA 4.0. I recolored them for blue, green and yellow. The masking-tape strips are in `media/textures/`. No generated art is used on the page.
 
 When you change CSS, JS or the JSON files, bump the `?v=` number in `index.html` and `script.js` so visitors do not get stale cached copies (GitHub Pages caches for 10 minutes).
+
+## Updating the content
+
+After editing `projects.json` or `content.json`, run `python tools/prerender.py`. It bakes the stats, the featured three games and a plain game list into `index.html`, so link previews and search engines see real content without running JavaScript.

@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261224').then((r) => r.json()),
-      fetch('content.json?v=20261224').then((r) => r.json()),
+      fetch('projects.json?v=20261226').then((r) => r.json()),
+      fetch('content.json?v=20261226').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -52,6 +52,7 @@
               <span class="badge ${p.prototype ? 'proto' : 'rel'}">${p.prototype ? 'Prototype' : 'Released'}</span>
               <span class="badge">${esc(p.engine)}</span>
               <span class="badge">${esc(p.dates || p.dateRange)}</span>
+              ${p.press && p.press.length ? `<span class="badge press">Press: ${esc(p.press[0].source)}</span>` : ''}
             </div>
           </div>
         </button>`;
@@ -103,7 +104,8 @@
     const artFiles = artOf(p);
     const hl = p.highlights || [];
     const roleAt = hl.findIndex((h) => /^My role:/i.test(h));
-    const role = roleAt >= 0 ? hl[roleAt].replace(/^My role:\s*/i, '') : '';
+    const role0 = roleAt >= 0 ? hl[roleAt].replace(/^My role:\s*/i, '') : '';
+    const role = role0.charAt(0).toUpperCase() + role0.slice(1);
     const notes = hl.filter((_, i) => i !== roleAt);
 
     $('#pd-body').innerHTML = `
@@ -238,6 +240,7 @@
           <button class="play-btn" aria-label="Play ${esc(v.title)}"><span class="play" aria-hidden="true">▶</span></button>
         </div>
         <h3><a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
+        ${v.note ? `<p class="note-line">${esc(v.note)}</p>` : ''}
       </article>`).join('');
   }
 
@@ -252,7 +255,7 @@
   /* ---------- Code ---------- */
   function renderRepos() {
     $('#repo-grid').innerHTML = state.repos.map((r) => `
-      <a class="repo" href="https://github.com/Spagoodlers/${esc(r.name)}" target="_blank" rel="noopener">
+      <a class="repo" href="${esc(r.url || 'https://github.com/Spagoodlers/' + r.name)}" target="_blank" rel="noopener">
         <h3>${esc(r.name)}</h3>
         <p>${esc(r.desc)}</p>
         <div class="repo-foot">
