@@ -26,7 +26,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261221" />
+  <link rel="stylesheet" href="styles.css?v=20261223" />
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -67,9 +67,9 @@
         <div class="intro">
           <div class="intro-text">
             <h2 class="hello">Hey, I'm Matthew.</h2>
-            <p>I'm a game developer and designer in Albuquerque. I design, program, paint and write. I'm self-taught and I've been at it for more than five years.</p>
-            <p>Right now I write Unity software for interactive museum exhibits at Ideum. Before that I made games on my own for three years. On the side I paint and run tabletop RPGs.</p>
-            <p>Most of my games start as prototypes to see if the idea is fun. Plenty of them die, and I show those too.</p>
+            <p>I'm a game developer and designer in Albuquerque. I design, program, paint, and write. I'm self-taught and I've been at it for more than five years.</p>
+            <p>In my current role at Ideum I build Unity software for interactive museum exhibits. Before that I made games on my own for three years. Outside of work I paint, and I run tabletop RPGs for paying players.</p>
+            <p>Most of my projects start as a quick prototype to find out if the idea is fun. Plenty of them die, and I show those too.</p>
             <div class="links">
               <a class="btn" href="https://github.com/Spagoodlers" target="_blank" rel="noopener">GitHub</a>
               <a class="btn" href="https://spagoodlers.itch.io/" target="_blank" rel="noopener">itch.io</a>
@@ -81,7 +81,7 @@
 
           <aside class="intro-side">
             <figure class="polaroid" id="hero-art">
-              <img src="media/art/foothills.jpg" alt="Foothills, a digital painting" />
+              <button type="button" class="polaroid-open" aria-label="View this painting larger"><img src="media/art/foothills.jpg" alt="Foothills, a digital painting" /></button>
               <figcaption>Foothills</figcaption>
             </figure>
             <div class="facts" id="status">
@@ -89,7 +89,6 @@
               <ul>
                 <li><b data-count="games">0</b> games released</li>
                 <li><b data-count="protos">0</b> prototypes</li>
-                <li><b data-count="engines">0</b> engines across them</li>
                 <li><b data-count="videos">0</b> videos</li>
                 <li><b data-count="art">0</b> paintings &amp; renders</li>
               </ul>
@@ -111,7 +110,7 @@
           </article>
           <article class="card">
             <h3>Programming</h3>
-            <ul class="tags"><li>Unity (C#)</li><li>GDScript</li><li>Lua</li><li>Python</li><li>Tools &amp; build pipelines</li><li>Git</li></ul>
+            <ul class="tags"><li>C# (Unity)</li><li>GDScript</li><li>Lua</li><li>Python</li></ul>
           </article>
           <article class="card">
             <h3>Art &amp; video</h3>
@@ -119,7 +118,7 @@
           </article>
           <article class="card wide">
             <h3>Engines &amp; software</h3>
-            <ul class="tags"><li>Unity</li><li>Unreal Engine</li><li>Godot</li><li>Pico-8</li><li>LÖVE</li><li>RPG Maker</li><li>Aseprite</li><li>Krita</li><li>DaVinci Resolve</li></ul>
+            <ul class="tags"><li>Unity</li><li>Unreal Engine 4</li><li>Godot</li><li>Pico-8</li><li>LÖVE</li><li>RPG Maker</li><li>Git</li><li>Aseprite</li><li>Krita</li><li>DaVinci Resolve</li></ul>
           </article>
         </div>
       </div>
@@ -129,14 +128,13 @@
     <section id="experience">
       <div class="wrap">
         <h2 class="heading">Experience</h2>
-        <p class="sub">Newest first.</p>
 
         <div class="log">
           <article class="job">
             <div class="when">2026 – now</div>
             <div class="what">
               <h3>Developer I <small>Ideum · Corrales, NM</small></h3>
-              <p>I write Unity software for interactive exhibits and multitouch hardware, like the touch tables and walls in museums.</p>
+              <p>I build Unity software for interactive exhibits and multitouch hardware. Clients include museums and cultural institutions, private industry and government.</p>
             </div>
           </article>
 
@@ -149,6 +147,7 @@
                 <li>Mostly solo, so I did a bit of everything: systems, levels, UI, story, 3D, sound, trailers.</li>
                 <li>Prototyped early, to find out what was fun before committing.</li>
                 <li>Built my own tools along the way.</li>
+                <li>Contract prototyping for a small startup, until the project ran out of funding.</li>
               </ul>
             </div>
           </article>
@@ -168,15 +167,19 @@
             <div class="when">2017 – 2022</div>
             <div class="what">
               <h3>Administrative Assistant III <small>Popejoy Hall · Albuquerque, NM</small></h3>
-              <p>Five years behind the scenes at a big performing-arts venue: events, scheduling, marketing and tech. I taught myself programming and game design on the side, and that's where this started.</p>
+              <p>Event production, scheduling, marketing and technical logistics for a major performing-arts venue. Five years of working with lots of people against hard deadlines.</p>
             </div>
           </article>
 
+        </div>
+
+        <h3 class="edu-h">Education</h3>
+        <div class="log">
           <article class="job">
             <div class="when">2014 – 2017</div>
             <div class="what">
               <h3>University of New Mexico <small>Albuquerque, NM</small></h3>
-              <p>I studied philosophy with a pre-law focus. I left before finishing the degree.</p>
+              <p>Philosophy, with a pre-law focus. I left before finishing the degree.</p>
             </div>
           </article>
         </div>
@@ -187,7 +190,7 @@
     <section id="games">
       <div class="wrap">
         <h2 class="heading">Games</h2>
-        <p class="sub">Newest first, shipped and unshipped mixed together, because that's the order I made them in. Open one for screenshots and how it works.</p>
+        <p class="sub">Shipped and unshipped games, mixed together. Open one for screenshots and how it works.</p>
         <div class="start" id="start-here" hidden></div>
         <div class="chips" id="game-filters" role="group" aria-label="Filter games">
           <button class="chip is-on" data-filter="all">All</button>
@@ -208,7 +211,6 @@
           <button class="chip" data-filter="painting">Paintings</button>
           <button class="chip" data-filter="3d">3D &amp; motion</button>
           <button class="chip" data-filter="game">Game art</button>
-          <button class="chip" data-filter="edit">Edits</button>
         </div>
         <div class="art-car" role="region" aria-roledescription="carousel" aria-label="Art gallery">
           <button class="car-btn" id="art-prev" aria-label="Previous images">&#8249;</button>
@@ -289,6 +291,15 @@
     <button class="lb-nav lb-next" aria-label="Next">▶</button>
   </dialog>
 
-  <script src="script.js?v=20261221"></script>
+  <!-- Video player -->
+  <dialog id="video-dialog" class="modal lightbox" aria-label="Video player">
+    <button class="modal-close" aria-label="Close" data-close>✕</button>
+    <figure class="lb-fig vid-fig">
+      <div class="vid-frame" id="vid-frame"></div>
+      <figcaption><span id="vid-title"></span> <a id="vid-link" href="#" target="_blank" rel="noopener">Watch on YouTube →</a></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="script.js?v=20261223"></script>
 </body>
 </html>

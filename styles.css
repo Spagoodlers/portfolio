@@ -146,7 +146,7 @@ main {
 .facts ul { list-style: none; margin: 0; padding: 0; }
 .facts li { border-bottom: 1px solid var(--line); padding: 4px 0; font-size: .95rem; }
 .facts li:last-child { border: 0; }
-.facts b { display: inline-block; min-width: 2em; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+.facts b { display: inline-block; min-width: 2em; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
 
 /* ---------- Cards / skills ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 16px; }
@@ -297,7 +297,7 @@ main {
 /* ---------- Highlights + video fallbacks ---------- */
 .notes { margin: 0 0 6px; padding-left: 4px; max-width: 64ch; list-style: none; }
 .notes li { margin: 6px 0; padding-left: 26px; position: relative; }
-.notes li::before { content: '✓'; position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--good); color: #1d5a2e; font-size: .72rem; font-weight: 800; display: grid; place-items: center; margin-top: 3px; }
+.notes li::before { content: '–'; position: absolute; left: 4px; top: 0; color: var(--soft); font-weight: 700; }
 .yt-fallback { margin: 2px 0 0; padding: 0 14px 10px; font-size: .85rem; }
 .pd-frame + .yt-fallback { padding: 0; }
 .yt-fallback a { display: inline-block; padding: 8px 2px; color: var(--soft); }
@@ -374,34 +374,52 @@ main {
   --pin-yellow: url(media/textures/pin-yellow.png);
   --pin-green: url(media/textures/pin-green.png);
 }
-:is(.game, .start-card, .card, .job, .repo, .video) { position: relative; }
-:is(.game, .start-card, .card, .job, .repo, .video)::before, :is(.game, .start-card, .card, .job, .repo, .video)::after { content: none; position: absolute; pointer-events: none; z-index: 6; }
+.game { position: relative; }
+.game::before, .game::after { content: none; position: absolute; pointer-events: none; z-index: 6; }
 /* 1: red pin, top centre */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+1)::before { content: ''; top: -31px; left: 50%; width: 17px; height: 36px; margin-left: -8px; background: var(--pin-red) center / 100% 100% no-repeat; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.3)); transform-origin: 50% 100%; transform: rotate(18deg); }
+.game:nth-child(7n+1)::before { content: ''; top: -31px; left: 50%; width: 17px; height: 36px; margin-left: -8px; background: var(--pin-red) center / 100% 100% no-repeat; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.3)); transform-origin: 50% 100%; transform: rotate(18deg); }
 /* 2: masking tape, top centre */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+2)::before { content: ''; top: -24px; left: 50%; width: 92px; height: 30px; margin-left: -46px; background: url(media/textures/tape1.png) center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); transform: rotate(-3deg); }
+.game:nth-child(7n+2)::before { content: ''; top: -24px; left: 50%; width: 92px; height: 30px; margin-left: -46px; background: url(media/textures/tape1.png) center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); transform: rotate(-3deg); }
 /* 3: scotch tape across both top corners */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+3)::before, :is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+3)::after { content: ''; top: -8px; width: 64px; height: 22px; }
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+3)::before { left: -16px; transform: rotate(-37deg); }
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+3)::after { right: -16px; transform: rotate(37deg); }
+.game:nth-child(7n+3)::before, .game:nth-child(7n+3)::after { content: ''; top: -8px; width: 64px; height: 22px; }
+.game:nth-child(7n+3)::before { left: -16px; transform: rotate(-37deg); }
+.game:nth-child(7n+3)::after { right: -16px; transform: rotate(37deg); }
 /* 4: blue pin, upper right */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+4)::before { content: ''; top: -31px; right: 30px; width: 17px; height: 36px; background: var(--pin-blue) center / 100% 100% no-repeat; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.3)); transform-origin: 50% 100%; transform: rotate(-24deg); }
+.game:nth-child(7n+4)::before { content: ''; top: -31px; right: 30px; width: 17px; height: 36px; background: var(--pin-blue) center / 100% 100% no-repeat; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.3)); transform-origin: 50% 100%; transform: rotate(-24deg); }
 /* 5: masking tape on the top-left corner */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+5)::before { content: ''; top: -16px; left: -18px; width: 84px; height: 28px; background: url(media/textures/tape2.png) center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); transform: rotate(-32deg); }
+.game:nth-child(7n+5)::before { content: ''; top: -16px; left: -18px; width: 84px; height: 28px; background: url(media/textures/tape2.png) center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); transform: rotate(-32deg); }
 /* 6: a strip of scotch tape across the top */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+6)::before { content: ''; top: -20px; left: 50%; width: 84px; height: 24px; margin-left: -42px; transform: rotate(1.5deg); }
+.game:nth-child(7n+6)::before { content: ''; top: -20px; left: 50%; width: 84px; height: 24px; margin-left: -42px; transform: rotate(1.5deg); }
 /* 7: green pin, upper left */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n)::before { content: ''; top: -31px; left: 30px; width: 17px; height: 36px; background: var(--pin-green) center / 100% 100% no-repeat; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.3)); transform-origin: 50% 100%; transform: rotate(30deg); }
+.game:nth-child(7n)::before { content: ''; top: -31px; left: 30px; width: 17px; height: 36px; background: var(--pin-green) center / 100% 100% no-repeat; filter: drop-shadow(2px 3px 2px rgba(0,0,0,.3)); transform-origin: 50% 100%; transform: rotate(30deg); }
 /* clear scotch tape: see-through, glossy, with ragged ends */
-:is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+3)::before, :is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+3)::after, :is(.game, .start-card, .card, .job, .repo, .video):nth-child(7n+6)::before {
+.game:nth-child(7n+3)::before, .game:nth-child(7n+3)::after, .game:nth-child(7n+6)::before {
   background: linear-gradient(180deg, rgba(236,244,255,.95), rgba(190,212,240,.78) 55%, rgba(232,241,255,.92));
   box-shadow: inset 0 0 0 1px rgba(120,150,190,.45);
   clip-path: polygon(3% 0, 97% 0, 100% 16%, 97% 33%, 100% 50%, 97% 66%, 100% 83%, 97% 100%, 3% 100%, 0 83%, 3% 66%, 0 50%, 3% 33%, 0 16%);
   backdrop-filter: blur(.4px);
 }
 /* the cards that used to clip their corners now round the picture instead */
-.game, .video { overflow: visible; }
+.game { overflow: visible; }
 .game-pic { border-radius: 11px 11px 0 0; }
 .video-thumb { border-radius: 11px 11px 0 0; }
 /* the popup gets a strip of tape too */
 #project-dialog::before { content: ''; position: absolute; top: -14px; left: 50%; width: 110px; height: 34px; margin-left: -55px; background: url(media/textures/tape2.png) center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0,0,0,.25)); transform: rotate(-2deg); pointer-events: none; z-index: 10; }
+
+/* ---------- Review fixes ---------- */
+.edu-h { margin: 34px 0 12px; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: var(--soft); }
+.polaroid-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.polaroid-open:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.video h3 a { display: inline-block; padding: 5px 0; min-height: 28px; color: inherit; text-decoration: none; }
+.video h3 a:hover { text-decoration: underline; }
+.video .yt-fallback { color: var(--soft); }
+.vid-fig { width: min(94vw, 1100px); max-width: none; }
+.vid-frame { position: relative; aspect-ratio: 16 / 9; max-height: 78vh; margin: 0 auto; background: #151a24; border-radius: 4px; overflow: hidden; }
+.vid-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vid-fig figcaption a { margin-left: 8px; color: var(--soft); white-space: nowrap; }
+.vid-fig figcaption a:hover { color: var(--ink); background: var(--hl); }
+/* slightly tilted text can render with jumpy letters; keep it crisp */
+.cover-label, .polaroid, .facts, .note, .art-item { text-rendering: geometricPrecision; backface-visibility: hidden; -webkit-font-smoothing: antialiased; }
+
+.heading + .log { margin-top: 20px; }
+@media (pointer: coarse) { .video h3 a { padding: 11px 0; min-height: 44px; } .video h3 { padding-top: 0; } }

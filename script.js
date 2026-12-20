@@ -6,7 +6,7 @@
   const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const LANG_COLORS = { Python: '#8fc7ff', JavaScript: '#ffec9a', HTML: '#ffb3cf', Lua: '#a6dbff', GDScript: '#a8ecd0', 'C#': '#d2b9ff' };
+  const LANG_COLORS = { Python: '#ffd43b', JavaScript: '#f3a76b', HTML: '#ffb3cf', Lua: '#a6dbff', GDScript: '#a8ecd0', 'C#': '#d2b9ff' };
 
   const state = { projects: [], art: [], artList: [], lightboxList: [], lightboxIndex: 0 };
 
@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261221').then((r) => r.json()),
-      fetch('content.json?v=20261221').then((r) => r.json()),
+      fetch('projects.json?v=20261223').then((r) => r.json()),
+      fetch('content.json?v=20261223').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -124,12 +124,12 @@
       ${p.press && p.press.length ? `<h3 class="pd-sub">In the press</h3><ul class="notes press">${p.press.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a> <span class="src">${esc(x.source)}</span></li>`).join('')}</ul>` : ''}
       ${p.playthroughs && p.playthroughs.length ? `<h3 class="pd-sub">People who played it</h3><div class="lp-grid">${p.playthroughs.map((v) => `
         <article class="video">
-          <div class="video-thumb" data-id="${esc(v.id)}">
+          <div class="video-thumb" data-id="${esc(v.id)}" data-title="${esc(v.title)}">
             <img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" />
             <button class="play-btn" aria-label="Play ${esc(v.title)}"><span class="play" aria-hidden="true">▶</span></button>
           </div>
-          <h3>${esc(v.title)}</h3>
-          <p class="yt-fallback">${esc(v.channel)} · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Watch on YouTube →</a></p>
+          <h3><a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
+          <p class="yt-fallback">${esc(v.channel)}</p>
         </article>`).join('')}</div>` : ''}
       ${p.embedUrl ? `<h3 class="pd-sub">Play it right here</h3><button class="btn" id="pd-play">Load the game</button><div class="pd-frame game" id="pd-game" hidden><iframe data-src="${esc(p.embedUrl)}" title="${esc(p.title)} playable" allowfullscreen></iframe></div>` : ''}
       ${artFiles.length ? `<h3 class="pd-sub">Art</h3><div class="pd-art">${artFiles.map((a, i) => `<button data-i="${i}" aria-label="View image ${i + 1}"><img loading="lazy" src="${esc(a.src)}" alt="${esc(p.title)} art ${i + 1}" /></button>`).join('')}</div>` : ''}
@@ -240,13 +240,20 @@
     const list = state.videos.filter((v) => filter === 'all' || v.cat === filter);
     $('#video-grid').innerHTML = list.map((v) => `
       <article class="video">
-        <div class="video-thumb" data-id="${esc(v.id)}">
+        <div class="video-thumb" data-id="${esc(v.id)}" data-title="${esc(v.title)}">
           <img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg" alt="" />
           <button class="play-btn" aria-label="Play ${esc(v.title)}"><span class="play" aria-hidden="true">▶</span></button>
         </div>
-        <h3>${esc(v.title)}</h3>
-        <p class="yt-fallback"><a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Watch on YouTube →</a></p>
+        <h3><a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
       </article>`).join('');
+  }
+
+  function openVideo(id, title) {
+    const dlg = $('#video-dialog');
+    $('#vid-frame').innerHTML = `<iframe src="https://www.youtube.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" title="${esc(title) || 'Video player'}" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+    $('#vid-title').textContent = title;
+    $('#vid-link').href = `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+    if (!dlg.open) dlg.showModal();
   }
 
   /* ---------- Code ---------- */
@@ -276,14 +283,17 @@
   /* ---------- Hero polaroid rotation ---------- */
   function initHeroArt() {
     const picks = state.art.filter((a) => a.cat === 'painting' || a.cat === '3d');
-    if (picks.length < 2 || reduceMotion) return;
+    if (!picks.length) return;
     const img = $('#hero-art img'); const cap = $('#hero-art figcaption');
     let i = Math.max(0, picks.findIndex((a) => a.title === 'Foothills'));
+    // click the painting to see it large, and step through the others from there
+    $('#hero-art .polaroid-open').addEventListener('click', () => openLightbox(picks, i));
+    if (picks.length < 2 || reduceMotion) return;
     // Load and decode the next picture before touching the visible one, so the swap never shows a blank or half-loaded frame.
     const load = (src) => new Promise((res) => { const p = new Image(); p.onload = p.onerror = () => res(); p.src = src; if (p.decode) p.decode().then(res, res); });
     let busy = false;
     setInterval(async () => {
-      if (busy || document.hidden) return;
+      if (busy || document.hidden || $('#lightbox').open) return;
       busy = true;
       const n = (i + 1) % picks.length;
       await load(picks[n].src);
@@ -360,14 +370,10 @@
       const b = e.target.closest('.art-item'); if (b) openLightbox(state.artList, +b.dataset.i);
     });
     const playVideo = (e) => {
-      if (!e.target.closest('.play-btn')) return;
-      const b = e.target.closest('.video-thumb');
-      // only one let's play at a time: put any other playing video back to its thumbnail
-      document.querySelectorAll('.video-thumb[data-orig]').forEach((t) => {
-        if (t !== b && t.querySelector('iframe')) { t.innerHTML = t.dataset.orig; }
-      });
-      if (!b.dataset.orig) b.dataset.orig = b.innerHTML;
-      b.innerHTML =`<iframe src="https://www.youtube.com/embed/${encodeURIComponent(b.dataset.id)}?autoplay=1&rel=0" title="Video player" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+      const btn = e.target.closest('.play-btn');
+      if (!btn) return;
+      const t = btn.closest('.video-thumb');
+      openVideo(t.dataset.id, t.dataset.title || '');
     };
     $('#video-grid').addEventListener('click', playVideo);
     $('#pd-body').addEventListener('click', playVideo);
@@ -394,6 +400,7 @@
     $$('dialog').forEach((d) => {
       d.addEventListener('click', (e) => { if (e.target === d || e.target.closest('[data-close]')) d.close(); });
     });
+    $('#video-dialog').addEventListener('close', () => { $('#vid-frame').innerHTML = ''; });
     $('#project-dialog').addEventListener('close', () => {
       $('#pd-body').innerHTML = '';
       if (/^#game=/.test(location.hash)) {
