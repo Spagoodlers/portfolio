@@ -1,0 +1,27 @@
+Office props on the home page
+=============================
+
+Every prop is a free 3D model made by someone else. I rendered each one in Blender as a 36 frame turntable,
+shrank it to pixel size, gave it an outline and a small palette, and the page spins the frames in CSS.
+I changed the soda can colours and the CRT case colour. Nothing else about the models is mine.
+All twelve models were published on Poly Pizza between 2017 and 2022.
+
+Models (found through https://poly.pizza):
+
+- "Traffic Cone" by Quaternius, CC0 1.0. https://poly.pizza/m/lAx8JytxGD
+- "Stapler" by CreativeTrio, CC0 1.0. https://poly.pizza/m/mQ9uliJkPK
+- "Soda Can" by Kenney, CC0 1.0. https://poly.pizza/m/KOLcdOATw6  (recoloured teal, purple and lime for the other cans)
+- "Rubber Duck" by CreativeTrio, CC0 1.0. https://poly.pizza/m/oH3dEdlDpB
+- "Office Chair" by Quaternius, CC0 1.0. https://poly.pizza/m/UfKvrZBK6C
+- "Houseplant" by Quaternius, CC0 1.0. https://poly.pizza/m/bfLOqIV5uP
+- "Mug With Office Tool" by CreativeTrio, CC0 1.0. https://poly.pizza/m/4jSgnM5WWk
+- "Water Cooler" by J-Toastie, CC BY 3.0. https://poly.pizza/m/zWi9p5FSxD
+- "Computer 90s" by Charlie, CC BY 3.0. https://poly.pizza/m/Bw55oYsbp8
+- "Macintosh Classic" by Charlie, CC BY 3.0. https://poly.pizza/m/goeJLARWbs
+- "CRT Monitor" by Jarlan Perez, CC BY 3.0. https://poly.pizza/m/8jVB0zIXKCv  (case recoloured)
+- "Printer" by Poly by Google, CC BY 3.0. https://poly.pizza/m/10S9yKY6LRc
+
+CC0 1.0:    https://creativecommons.org/publicdomain/zero/1.0/
+CC BY 3.0:  https://creativecommons.org/licenses/by/3.0/
+
+Thank you to Quaternius, Kenney, CreativeTrio, J-Toastie, Charlie, Jarlan Perez and Poly by Google.

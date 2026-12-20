@@ -113,6 +113,53 @@
       "title": "Skull Mountain",
       "medium": "Blender render",
       "cat": "3d"
+    },
+    {
+      "src": "media/art/kiln-gun-embersmith.jpg",
+      "title": "Kiln Gun: Embersmith",
+      "medium": "Blender render",
+      "cat": "3d",
+      "hero": false
+    },
+    {
+      "src": "media/art/kiln-gun-kiln.jpg",
+      "title": "Kiln Gun: The Kiln",
+      "medium": "Blender render",
+      "cat": "3d",
+      "hero": false
+    },
+    {
+      "src": "media/art/subsea-necrotomic-menagerie.jpg",
+      "title": "Subsea Necrotomic Menagerie",
+      "medium": "Blender render. Cover art not mine",
+      "cat": "3d",
+      "hero": false
+    },
+    {
+      "src": "media/art/training-field.jpg",
+      "title": "Training Field 01",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/pink-valley.jpg",
+      "title": "Pink Valley",
+      "medium": "Digital painting",
+      "cat": "painting"
+    },
+    {
+      "src": "media/art/street.jpg",
+      "title": "Street Study",
+      "medium": "Digital painting",
+      "cat": "painting",
+      "hero": false
+    },
+    {
+      "src": "media/art/nuketown-poster.jpg",
+      "title": "Nuketown Festival",
+      "medium": "Poster comp for a tabletop game",
+      "cat": "painting",
+      "hero": false
     }
   ],
   "videos": [
@@ -208,12 +255,6 @@
     }
   ],
   "repos": [
-    {
-      "name": "art_and_cyrus",
-      "lang": "GDScript",
-      "desc": "Source for Art and Cyrus, a Godot Wild Jam 53 game.",
-      "url": "https://github.com/New-Shape-Studios/art_and_cyrus"
-    },
     {
       "name": "moonsync",
       "lang": "Python",

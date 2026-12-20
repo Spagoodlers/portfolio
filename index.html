@@ -26,9 +26,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261227" />
+  <link rel="stylesheet" href="styles.css?v=20270105" />
 </head>
 <body>
+  <canvas id="world" aria-hidden="true"></canvas>
   <a class="skip" href="#about">Skip to content</a>
 
   <!-- Divider tabs -->
@@ -45,19 +46,35 @@
     </ul>
   </nav>
 
-  <!-- The notebook cover, lying on the desk -->
+  <!-- A composition book on the desk. It runs off the top of the page and slides under the white page below. -->
   <header class="desk" id="about">
-        <div class="cover">
-          <div class="cover-label">
-            <p class="cover-small">Game dev · design · art · everything else</p>
-            <h1>Matthew Cossum</h1>
-            <p class="cover-fields">
-              <span>Also known as <b>Spagoodlers</b></span>
-              <span>Based in <b>Albuquerque, NM</b></span>
-              <span>Currently <b>Developer at Ideum</b></span>
-            </p>
-          </div>
-        </div>
+    <div class="cover"></div>
+    <div class="props" aria-hidden="true">
+      <span class="drift g-a" style="--y:78px;--dur:86s;--delay:-9s;--dy:26px;--x:8%"><span class="bob" style="--bd:6s"><i class="spr spr-soda-red" style="--spf:0.17s;--sd:-0.85s"></i></span></span>
+      <span class="drift g-a" style="--y:150px;--dur:104s;--delay:-61s;--dy:-14px;--x:70%"><span class="bob" style="--bd:6s"><i class="spr spr-pc90s" style="--spf:0.2s;--sd:-7.0s"></i></span></span>
+      <span class="drift g-a" style="--y:196px;--dur:92s;--delay:-33s;--dy:18px;--x:28%"><span class="bob" style="--bd:5s"><i class="spr spr-cone" style="--spf:0.16s;--sd:-4.0s"></i></span></span>
+      <span class="drift g-a" style="--y:96px;--dur:72s;--delay:-50s;--dy:10px;--x:86%"><span class="bob" style="--bd:5s"><i class="spr spr-soda-teal" style="--spf:0.15s;--sd:-0.6s"></i></span></span>
+      <span class="drift g-b" style="--y:58px;--dur:118s;--delay:-22s;--dy:22px;--x:46%"><span class="bob" style="--bd:6s"><i class="spr spr-macclassic" style="--spf:0.19s;--sd:-6.65s"></i></span></span>
+      <span class="drift g-b" style="--y:128px;--dur:96s;--delay:-75s;--dy:-10px;--x:14%"><span class="bob" style="--bd:5s"><i class="spr spr-stapler" style="--spf:0.14s;--sd:-0.98s"></i></span></span>
+      <span class="drift g-b" style="--y:214px;--dur:80s;--delay:-14s;--dy:8px;--x:60%"><span class="bob" style="--bd:4s"><i class="spr spr-duck" style="--spf:0.18s;--sd:-4.86s"></i></span></span>
+      <span class="drift g-b" style="--y:44px;--dur:130s;--delay:-96s;--dy:16px;--x:94%"><span class="bob" style="--bd:6s"><i class="spr spr-cooler" style="--spf:0.21s;--sd:-6.72s"></i></span></span>
+      <span class="drift g-c" style="--y:390px;--dur:100s;--delay:-40s;--dy:30px;--x:30%"><span class="bob" style="--bd:6s"><i class="spr spr-crt" style="--spf:0.2s;--sd:-1.0s"></i></span></span>
+      <span class="drift g-c" style="--y:470px;--dur:78s;--delay:-2s;--dy:-20px;--x:10%"><span class="bob" style="--bd:4s"><i class="spr spr-soda-purple" style="--spf:0.16s;--sd:-4.8s"></i></span></span>
+      <span class="drift g-c" style="--y:540px;--dur:124s;--delay:-80s;--dy:24px;--x:80%"><span class="bob" style="--bd:4s"><i class="spr spr-chair" style="--spf:0.22s;--sd:-3.3s"></i></span></span>
+      <span class="drift g-c" style="--y:650px;--dur:68s;--delay:-27s;--dy:16px;--x:55%"><span class="bob" style="--bd:6s"><i class="spr spr-soda-lime" style="--spf:0.17s;--sd:-0.85s"></i></span></span>
+      <span class="drift g-c" style="--y:720px;--dur:110s;--delay:-58s;--dy:-26px;--x:20%"><span class="bob" style="--bd:4s"><i class="spr spr-plant" style="--spf:0.2s;--sd:-0.6s"></i></span></span>
+      <span class="drift g-c" style="--y:330px;--dur:108s;--delay:-12s;--dy:20px;--x:66%"><span class="bob" style="--bd:5s"><i class="spr spr-printer" style="--spf:0.19s;--sd:-3.04s"></i></span></span>
+      <span class="drift g-c" style="--y:800px;--dur:88s;--delay:-36s;--dy:12px;--x:90%"><span class="bob" style="--bd:4s"><i class="spr spr-pens" style="--spf:0.16s;--sd:-0.96s"></i></span></span>
+    </div>
+    <div class="cover-label">
+      <p class="cover-small">Game dev · design · art · everything else</p>
+      <h1>Matthew Cossum</h1>
+      <p class="cover-fields">
+        <span>Also known as <b>Spagoodlers</b></span>
+        <span>Based in <b>Albuquerque, NM</b></span>
+        <span>Currently <b>Developer at Ideum</b></span>
+      </p>
+    </div>
   </header>
 
   <main>
@@ -88,9 +105,9 @@
               <h3>The short version</h3>
               <ul>
                 <li><b data-count="games">7</b> games released</li>
-                <li><b data-count="protos">12</b> prototypes</li>
+                <li><b data-count="protos">13</b> prototypes</li>
                 <li><b data-count="videos">15</b> videos</li>
-                <li><b data-count="art">19</b> paintings &amp; renders</li>
+                <li><b data-count="art">26</b> paintings &amp; renders</li>
               </ul>
             </div>
           </aside>
@@ -198,7 +215,7 @@
           <button class="chip" data-filter="prototype">Prototypes</button>
         </div>
         <div id="game-grid" class="game-grid"></div>
-        <!--prerender:games--><noscript><ul><li><b>Capture the King</b> (LÖVE, Mar-Apr 2026): A chess roguelike where your pieces earn extra moves and abilities, and your army carries across a whole run. Think Slay the Spire, but the deck is also a chess army: pick up pieces and cards, collect relics, take on bosses. </li><li><b>1799: Marin Corsair</b> (Pico-8 + PicoLove (LÖVE), May-Jun 2025): An Age of Sail roguelike in the spirit of FTL. It&#x27;s 1799, you&#x27;re a French-aligned corsair, and you have to get news of the Nile to Havana while Britain, France and Spain all want to stop you. Pico-8 pixel art, my own tooling. </li><li><b>Glark Island</b> (Godot, Feb-Mar 2024): A Chao-like glark horse racer. You breed and look after glarks on an island full of minigames. </li><li><b>Glark vs Gooblins</b> (Pico-8, Oct 2023): A small top-down arena crawler in Pico-8. Clear rooms, grab gear and see how long Glark lasts against the Gooblins. You can play it right here. <a href="https://spagoodlers.itch.io/glark-vs-gooblins">itch.io</a></li><li><b>Fortune&#x27;s Favors</b> (Godot, Oct 2023): A narrative point-and-click where you&#x27;re a conman intruding on the execution of a will. But maybe you&#x27;re family after all? </li><li><b>Cradle to Grave</b> (Godot, Jul 2023): A puzzle platformer where every step ages you. A baby crawls, an adult jumps and carries, an elder uses keys, and a spirit passes through walls. Get everyone to the exit. Made for the GMTK Game Jam in July 2023. It works, but it wasn&#x27;t fun. </li><li><b>Idle Bouncy Ball Simulator</b> (Godot, Jun 2023): An idle game about satisfying physics, big numbers, and watching a ball do its thing. <a href="https://spagoodlers.itch.io/idle-bouncy-ball-simulator">itch.io</a></li><li><b>Cosmic Conductor</b> (Godot, Jun 2023): A single-player card game about nudging newly found planets toward world peace, democracy and decent weather before time runs out. A high-score chaser. </li><li><b>Mythos Trail</b> (Godot, Apr-May 2023): Oregon Trail meets cosmic horror. You lead a party of survivors across a procedurally generated US, through ten years of fog, managing food, health, sanity and some very questionable decisions. It all plays out on an old terminal inside a bunker. </li><li><b>Kernel Panik</b> (Godot, 2021, then Jan-Feb 2023): A cyberpunk card game about a heist gone wrong. Two players grab the bag and race for the elevator before the building locks down. I pitched this card game to land the Portal Wars design contract, and later tried to turn it into a 3D multiplayer game in Godot. </li><li><b>Art and Cyrus</b> (Godot, Jan 2023): A moody top-down sci-fi game aboard a ship. It opens with androids putting two generations of human workers out of a job. Made for a game jam. <a href="https://spagoodlers.itch.io/godot-wild-jam-53-game">itch.io</a> <a href="https://github.com/New-Shape-Studios/art_and_cyrus">source</a></li><li><b>Spectral Post</b> (Godot, Dec 2022): Crazy Taxi style frantic delivery, on an island of friendly ghosts who need their parcels moved around. </li><li><b>Delver of the Depths</b> (Godot, May 2022): A stark black-and-white game about going down. Set up your rooms, hit Delve, and see how far the depths let you get. Free to play in your browser. <a href="https://spagoodlers.itch.io/delver-of-the-depths">itch.io</a></li><li><b>Corgi Cannoneer</b> (Godot, Apr 2022): A physics shoot-em-up where you&#x27;re an energetic corgi dragging a wagon full of weapons. </li><li><b>Vampire Special Order</b> (RPG Maker V, Mar 2022): A vampire pizzeria story. You start your training at Papa Dave&#x27;s Poppin&#x27; Pizzeria, where the special orders are things like 1 L blood and 1 L diet blood. Made with Doc Karl under New Shape Studios. <a href="https://dockarl.itch.io/vampire-special-order">itch.io</a></li><li><b>Doomscroll</b> (Godot, Jan-Mar 2022): A Cold War CRPG in sepia isometric 2D, inspired by Fallout, Papers, Please and Disco Elysium. You inspect papers, build a character and get through a bleak alternate 20th century. It stayed a prototype and a pitch deck. </li><li><b>Portal Wars</b> (Tabletop Playground + Inkscape, Nov-Dec 2021): A tactical card-and-tile game I was lead designer on, on a contract in late 2021. Hero decks, terrain you reshape with cards, and a playable digital tabletop I built to test it. </li><li><b>Slenderwave &amp; The Eight Vibez</b> (Unreal Engine 4, Aug 2021): A vaporwave horror game set in a neon arcade, all VHS static. Doc Karl and I made it for the Vaporwave Horror Jam. <a href="https://dockarl.itch.io/slenderwave-and-the-eight-vibez">itch.io</a></li><li><b>Vendless Runner</b> (Unreal Engine 4, 2021): My GMTK Game Jam 2021 entry (the jam title was Endless Runner). You run down a striped hallway while the score, speed and BPM keep climbing. <a href="https://spagoodlers.itch.io/vendless">itch.io</a></li></ul></noscript><!--/prerender:games-->
+        <!--prerender:games--><noscript><ul><li><b>Capture the King</b> (LÖVE, Mar-Apr 2026): A chess roguelike where your pieces earn extra moves and abilities, and your army carries across a whole run. Think Slay the Spire, but the deck is also a chess army: pick up pieces and cards, collect relics, take on bosses. </li><li><b>1799: Marin Corsair</b> (Pico-8 + PicoLove (LÖVE), May-Jun 2025): An Age of Sail roguelike in the spirit of FTL. It&#x27;s 1799, you&#x27;re a French-aligned corsair, and you have to get news of the Nile to Havana while Britain, France and Spain all want to stop you. Pico-8 pixel art, my own tooling. </li><li><b>Static Cam Jam</b> (Godot, Oct-Nov 2024): A small survival-horror game in a graveyard, shot from fixed camera angles that cut as you walk. Dig up items, keep an item box and shoot your way through waves of zombies. </li><li><b>Glark Island</b> (Godot, Feb-Mar 2024): A Chao-like glark horse racer. You breed and look after glarks on an island full of minigames. </li><li><b>Glark vs Gooblins</b> (Pico-8, Oct 2023): A small top-down arena crawler in Pico-8. Clear rooms, grab gear and see how long Glark lasts against the Gooblins. You can play it right here. <a href="https://spagoodlers.itch.io/glark-vs-gooblins">itch.io</a></li><li><b>Fortune&#x27;s Favors</b> (Godot, Oct 2023): A narrative point-and-click where you&#x27;re a conman intruding on the execution of a will. But maybe you&#x27;re family after all? </li><li><b>Cradle to Grave</b> (Godot, Jul 2023): A puzzle platformer where every step ages you. A baby crawls, an adult jumps and carries, an elder uses keys, and a spirit passes through walls. Get everyone to the exit. Made for the GMTK Game Jam in July 2023. It works, but it wasn&#x27;t fun. </li><li><b>Idle Bouncy Ball Simulator</b> (Godot, Jun 2023): An idle game about satisfying physics, big numbers, and watching a ball do its thing. <a href="https://spagoodlers.itch.io/idle-bouncy-ball-simulator">itch.io</a></li><li><b>Cosmic Conductor</b> (Godot, Jun 2023): A single-player card game about nudging newly found planets toward world peace, democracy and decent weather before time runs out. A high-score chaser. </li><li><b>Mythos Trail</b> (Godot, Apr-May 2023): Oregon Trail meets cosmic horror. You lead a party of survivors across a procedurally generated US, through ten years of fog, managing food, health, sanity and some very questionable decisions. It all plays out on an old terminal inside a bunker. </li><li><b>Kernel Panik</b> (Godot, 2021, then Jan-Feb 2023): A cyberpunk card game about a heist gone wrong. Two players grab the bag and race for the elevator before the building locks down. I pitched this card game to land the Portal Wars design contract, and later tried to turn it into a 3D multiplayer game in Godot. </li><li><b>Art and Cyrus</b> (Godot, Jan 2023): A moody top-down sci-fi game aboard a ship. It opens with androids putting two generations of human workers out of a job. Made for a game jam. <a href="https://spagoodlers.itch.io/godot-wild-jam-53-game">itch.io</a></li><li><b>Spectral Post</b> (Godot, Dec 2022): Crazy Taxi style frantic delivery, on an island of friendly ghosts who need their parcels moved around. </li><li><b>Delver of the Depths</b> (Godot, May 2022): A stark black-and-white game about going down. Set up your rooms, hit Delve, and see how far the depths let you get. Free to play in your browser. <a href="https://spagoodlers.itch.io/delver-of-the-depths">itch.io</a></li><li><b>Corgi Cannoneer</b> (Godot, Apr 2022): A physics shoot-em-up where you&#x27;re an energetic corgi dragging a wagon full of weapons. </li><li><b>Vampire Special Order</b> (RPG Maker V, Mar 2022): A vampire pizzeria story. You start your training at Papa Dave&#x27;s Poppin&#x27; Pizzeria, where the special orders are things like 1 L blood and 1 L diet blood. Made with Doc Karl under New Shape Studios. <a href="https://dockarl.itch.io/vampire-special-order">itch.io</a></li><li><b>Doomscroll</b> (Godot, Jan-Mar 2022): A Cold War CRPG in sepia isometric 2D, inspired by Fallout, Papers, Please and Disco Elysium. You inspect papers, build a character and get through a bleak alternate 20th century. It stayed a prototype and a pitch deck. </li><li><b>Portal Wars</b> (Tabletop Playground + Inkscape, Nov-Dec 2021): A tactical card-and-tile game I was lead designer on, on a contract in late 2021. Hero decks, terrain you reshape with cards, and a playable digital tabletop I built to test it. </li><li><b>Slenderwave &amp; The Eight Vibez</b> (Unreal Engine 4, Aug 2021): A vaporwave horror game set in a neon arcade, all VHS static. Doc Karl and I made it for the Vaporwave Horror Jam. <a href="https://dockarl.itch.io/slenderwave-and-the-eight-vibez">itch.io</a></li><li><b>Vendless Runner</b> (Unreal Engine 4, 2021): My GMTK Game Jam 2021 entry (the jam title was Endless Runner). You run down a striped hallway while the score, speed and BPM keep climbing. <a href="https://spagoodlers.itch.io/vendless">itch.io</a></li></ul></noscript><!--/prerender:games-->
       </div>
     </section>
 
@@ -209,7 +226,7 @@
         <p class="sub">Paintings, 3D work and art from my games.</p>
         <div class="chips" id="art-filters" role="group" aria-label="Filter art">
           <button class="chip is-on" data-filter="all">All</button>
-          <button class="chip" data-filter="painting">Paintings</button>
+          <button class="chip" data-filter="painting">2D art</button>
           <button class="chip" data-filter="3d">3D &amp; motion</button>
           <button class="chip" data-filter="game">Game art</button>
         </div>
@@ -272,7 +289,10 @@
     </section>
   </main>
 
-  <footer class="footer"><p>Made by hand in Albuquerque.</p></footer>
+  <footer class="footer">
+    <p>Made by hand in Albuquerque.</p>
+    <p class="credits">The floating office props are free 3D models by Quaternius, Kenney, CreativeTrio, J-Toastie, Charlie, Jarlan Perez and Poly by Google. <a href="media/props/CREDITS.txt">Credits and licences</a>.</p>
+  </footer>
   <a href="#about" class="to-top" aria-label="Back to top" id="to-top" hidden>↑ Top</a>
 
   <!-- Game details -->
@@ -303,6 +323,7 @@
     </figure>
   </dialog>
 
-  <script src="script.js?v=20261227"></script>
+  <script src="world.js?v=20270105" defer></script>
+  <script src="script.js?v=20270105"></script>
 </body>
 </html>

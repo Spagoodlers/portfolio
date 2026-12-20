@@ -244,7 +244,6 @@
         "enemy.gif"
       ],
       "itchUrl": "https://spagoodlers.itch.io/godot-wild-jam-53-game",
-      "gitUrl": "https://github.com/New-Shape-Studios/art_and_cyrus",
       "prototype": false,
       "release": "Released",
       "dateRange": "2023",
@@ -342,6 +341,78 @@
     }
   ],
   "prototypes": [
+    {
+      "id": "static-cam-jam",
+      "title": "Static Cam Jam",
+      "nickname": "Static Cam Jam",
+      "description": "A small survival-horror game in a graveyard, shot from fixed camera angles that cut as you walk. Dig up items, keep an item box and shoot your way through waves of zombies.",
+      "engine": "Godot",
+      "trailer": "",
+      "embedUrl": "",
+      "mediaPath": "media/static-cam-jam/",
+      "banner": "banner.jpg",
+      "art": [
+        {
+          "f": "item-pickup.jpg",
+          "t": "Digging up an item. The inventory is a grid you can rearrange",
+          "m": "In game"
+        },
+        {
+          "f": "wave-one.jpg",
+          "t": "Starting the first wave",
+          "m": "In game"
+        },
+        {
+          "f": "night.jpg",
+          "t": "The camera angle changes as you move through the graveyard",
+          "m": "In game"
+        },
+        {
+          "f": "last-line.jpg",
+          "t": "Your character talks to himself. Not always cheerfully",
+          "m": "In game"
+        },
+        {
+          "f": "pickup.gif",
+          "t": "Finding something on the dirt",
+          "m": "Gameplay GIF"
+        },
+        {
+          "f": "wave.gif",
+          "t": "Wave one starts",
+          "m": "Gameplay GIF"
+        },
+        {
+          "f": "zombies.gif",
+          "t": "Zombies walk a path straight at you",
+          "m": "Gameplay GIF"
+        }
+      ],
+      "itchUrl": "",
+      "gitUrl": "",
+      "prototype": true,
+      "release": "Unreleased",
+      "dateRange": "2024",
+      "month": 10,
+      "color": "#d9576b",
+      "skills": [
+        "Survival Horror",
+        "Camera Work",
+        "Godot"
+      ],
+      "highlights": [
+        "Fixed camera angles that cut as you walk from area to area",
+        "A PlayStation-style look with a CRT filter on top",
+        "An item box and grid inventory, built on the GLoot plugin",
+        "Made for a jam, October to November 2024"
+      ],
+      "build": [
+        "Zombies follow a path toward you in waves; you start each wave yourself",
+        "Free assets: zombie model by Max Damage, graveyard pieces from Kenney",
+        "Written in GDScript on Godot 4.2"
+      ],
+      "dates": "Oct-Nov 2024"
+    },
     {
       "id": "corgi-canoneer",
       "title": "Corgi Cannoneer",
@@ -1128,6 +1199,11 @@
           "m": "Screenshot"
         },
         {
+          "f": "cover.png",
+          "t": "Cover art: \"No News is Good News\"",
+          "m": "Pixel art"
+        },
+        {
           "f": "iso-test.jpg",
           "t": "The test scene: a 3D character rendered into 2D sprites, lit with real-time 2D lighting",
           "m": "Screenshot"
@@ -1406,6 +1482,50 @@
     {
       "id": "doomscroll",
       "why": "A Cold War CRPG that never shipped, with the pitch deck"
+    },
+    {
+      "id": "glark-island",
+      "why": "Raise and race glarks on an island full of minigames"
+    },
+    {
+      "id": "static-cam-jam",
+      "why": "A zombie graveyard shot from fixed camera angles"
+    },
+    {
+      "id": "kernel-panik",
+      "why": "A cyberpunk heist card game. I pitched it to get the Portal Wars contract"
+    },
+    {
+      "id": "fortunes-favors",
+      "why": "A conman barges in on the execution of a will. Maybe he's family after all"
+    },
+    {
+      "id": "corgi-canoneer",
+      "why": "You're a corgi dragging a wagon full of weapons"
+    },
+    {
+      "id": "cosmic-conductor",
+      "why": "Steer new planets toward world peace and decent weather"
+    },
+    {
+      "id": "cradle-to-grave",
+      "why": "A puzzle platformer where every step ages you"
+    },
+    {
+      "id": "vampire-special-order",
+      "why": "A vampire pizzeria story, made with Doc Karl"
+    },
+    {
+      "id": "art-and-cyrus",
+      "why": "Moody top-down sci-fi aboard a ship, made for a game jam"
+    },
+    {
+      "id": "idle-bouncy-ball",
+      "why": "An idle game that's mostly satisfying physics"
+    },
+    {
+      "id": "vendless-runner",
+      "why": "A hallway runner that keeps speeding up, for GMTK 2021"
     }
   ]
 }

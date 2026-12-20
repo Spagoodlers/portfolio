@@ -19,6 +19,8 @@ The page is data-driven. All the content lives in two JSON files and `script.js`
 | `projects.json` | Every game: description, role, highlights, "under the hood" notes, art captions, links, dates |
 | `content.json` | Paintings, videos and repos |
 | `media/` | Screenshots, GIFs and art, one folder per game |
+| `world.js` | The slow, wobbly backdrop behind the page, drawn on a small canvas |
+| `media/props/` | The floating office props (sprite sheets) and their credits |
 
 To add a game, add an entry to `projects.json` and a folder under `media/`. Nothing else needs to change.
 
@@ -44,6 +46,8 @@ Pushing to `main` deploys to GitHub Pages through the workflow in `.github/workf
 ## Photo credits
 
 The pushpins (`media/textures/pin-*.png`) are cut from a photograph, "Push-pin.jpg" by Xiaopihar on Wikimedia Commons, licensed CC BY-SA 4.0. I recolored them for blue, green and yellow. The masking-tape strips are in `media/textures/`. No generated art is used on the page.
+
+The floating office props (cones, staplers, soda cans, old computers and so on) are free 3D models by other artists. I rendered them to sprite sheets in Blender. The names, links and licences are in `media/props/CREDITS.txt`.
 
 When you change CSS, JS or the JSON files, bump the `?v=` number in `index.html` and `script.js` so visitors do not get stale cached copies (GitHub Pages caches for 10 minutes).
 

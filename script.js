@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261227').then((r) => r.json()),
-      fetch('content.json?v=20261227').then((r) => r.json()),
+      fetch('projects.json?v=20270105').then((r) => r.json()),
+      fetch('content.json?v=20270105').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -60,18 +60,17 @@
   }
 
   /* ---------- Start here: three picks for people in a hurry ---------- */
-  // The strip shows three picks at a time. Once all three have been opened, they animate out one by one
-  // and the next three take their place ("If you only open three more").
+  // The strip shows three picks at a time. Open all three and they animate out one by one and the next three
+  // take their place. It walks through every game, then starts over. Nothing is saved, so a refresh starts again.
   const WAVE = 3;
-  const opened = new Set();
-  try { JSON.parse(sessionStorage.getItem('opened') || '[]').forEach((x) => opened.add(x)); } catch (e) { /* private mode: fine */ }
-  const markOpened = (id) => { opened.add(id); try { sessionStorage.setItem('opened', JSON.stringify([...opened])); } catch (e) { /* ignore */ } };
   let startWave = 0; let startBusy = false;
+  const waveSeen = new Set(); // ids opened since the current three appeared
+  const markOpened = (id) => { waveSeen.add(id); };
   const startPicks = () => (state.featured || []).map((f) => ({ f, p: state.projects.find((x) => x.id === f.id) })).filter((x) => x.p);
-  const waveDone = (picks, w) => picks.slice(w * WAVE, w * WAVE + WAVE).every((x) => opened.has(x.p.id));
+  const waveOf = (picks, w) => Array.from({ length: Math.min(WAVE, picks.length) }, (_, k) => picks[(w * WAVE + k) % picks.length]);
+  const waveDone = (picks, w) => waveOf(picks, w).every((x) => waveSeen.has(x.p.id));
   function startHtml(picks, w, anim) {
-    const cur = picks.slice(w * WAVE, w * WAVE + WAVE);
-    return '<h3 class="start-title">' + (w ? 'If you only open three more' : 'If you only open three') + '</h3><div class="start-row">' + cur.map(({ f, p }, i) => `
+    return '<h3 class="start-title">' + (w ? 'If you only open three more' : 'If you only open three') + '</h3><div class="start-row">' + waveOf(picks, w).map(({ f, p }, i) => `
       <button class="start-card${anim ? ' is-in' : ''}" style="animation-delay:${i * 150}ms" data-id="${esc(p.id)}" aria-label="Open ${esc(p.title)}">
         <span class="start-pic">${p.banner ? `<img loading="lazy" src="${esc(p.mediaPath + p.banner)}" alt="" />` : ''}</span>
         <span class="start-text"><b>${esc(p.title)}</b><span>${esc(f.why)}</span></span>
@@ -82,17 +81,15 @@
     if (!box) return;
     const picks = startPicks();
     box.hidden = !picks.length;
-    // if you already opened a whole set earlier this visit, start on the next one
     startWave = 0;
-    while ((startWave + 1) * WAVE < picks.length && waveDone(picks, startWave)) startWave++;
     box.innerHTML = picks.length ? startHtml(picks, startWave, false) : '';
   }
   function advanceStart() {
     const box = $('#start-here');
     const picks = startPicks();
-    if (!box || startBusy || (startWave + 1) * WAVE >= picks.length || !waveDone(picks, startWave)) return;
+    if (!box || startBusy || picks.length <= WAVE || !waveDone(picks, startWave)) return;
     startBusy = true;
-    const swap = () => { startWave++; box.innerHTML = startHtml(picks, startWave, !reduceMotion); startBusy = false; };
+    const swap = () => { startWave++; waveSeen.clear(); box.innerHTML = startHtml(picks, startWave, !reduceMotion); startBusy = false; };
     if (reduceMotion) { swap(); return; }
     const cards = $$('.start-card', box);
     cards.forEach((c, i) => { c.style.animationDelay = (i * 150) + 'ms'; c.classList.add('is-out'); });
@@ -190,7 +187,9 @@
   let artFilter = 'all';
   const car = { page: 0, cols: 4, rows: 2, minH: 0 };
   const artLayout = () => (innerWidth <= 560 ? { cols: 2, rows: 3 } : innerWidth <= 860 ? { cols: 3, rows: 2 } : { cols: 4, rows: 2 });
-  const artPer = () => car.cols * car.rows;
+  const artCap = () => car.cols * car.rows;
+  // spread the pieces evenly over the pages, so the last page is never one lonely tile
+  const artPer = () => { const n = state.artList.length; return n ? Math.ceil(n / Math.ceil(n / artCap())) : artCap(); };
   const artPages = () => Math.max(1, Math.ceil(state.artList.length / artPer()));
   const GHOST = 'data:image/gif;base64,R0lGODlhAQABAAAAACwAAAAAAQABAAA=';
   function drawArt() {
@@ -204,7 +203,7 @@
         <span>${esc(a.title)}<small>${esc(a.medium)}</small></span>
       </button>`).join('')
       // empty tiles on the last page keep the grid the same size
-      + Array.from({ length: artPer() - items.length }, () => `<div class="art-item art-ghost" aria-hidden="true"><img alt="" src="${GHOST}" /><span>&nbsp;<small>&nbsp;</small></span></div>`).join('');
+      + Array.from({ length: artCap() - items.length }, () => `<div class="art-item art-ghost" aria-hidden="true"><img alt="" src="${GHOST}" /><span>&nbsp;<small>&nbsp;</small></span></div>`).join('');
     grid.style.minHeight = '';
     car.minH = Math.max(car.minH, grid.offsetHeight);
     grid.style.minHeight = car.minH + 'px';
@@ -306,7 +305,7 @@
 
   /* ---------- Hero polaroid rotation ---------- */
   function initHeroArt() {
-    const picks = state.art.filter((a) => a.cat === 'painting' || a.cat === '3d');
+    const picks = state.art.filter((a) => (a.cat === 'painting' || a.cat === '3d') && a.hero !== false);
     if (!picks.length) return;
     const img = $('#hero-art img'); const cap = $('#hero-art figcaption');
     let i = Math.max(0, picks.findIndex((a) => a.title === 'Foothills'));
