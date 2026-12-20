@@ -27,7 +27,7 @@ for k, v in counts.items():
     s = re.sub(r'(<b data-count="%s">)\d+(</b>)' % k, r'\g<1>%d\g<2>' % v, s)
 
 picks = []
-for f in P.get('featured', []):
+for f in P.get('featured', [])[:3]:
     g = next((x for x in games if x['id'] == f['id']), None)
     if g: picks.append((f, g))
 start = ''

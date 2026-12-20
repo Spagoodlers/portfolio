@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20261226').then((r) => r.json()),
-      fetch('content.json?v=20261226').then((r) => r.json()),
+      fetch('projects.json?v=20261227').then((r) => r.json()),
+      fetch('content.json?v=20261227').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -60,16 +60,43 @@
   }
 
   /* ---------- Start here: three picks for people in a hurry ---------- */
+  // The strip shows three picks at a time. Once all three have been opened, they animate out one by one
+  // and the next three take their place ("If you only open three more").
+  const WAVE = 3;
+  const opened = new Set();
+  try { JSON.parse(sessionStorage.getItem('opened') || '[]').forEach((x) => opened.add(x)); } catch (e) { /* private mode: fine */ }
+  const markOpened = (id) => { opened.add(id); try { sessionStorage.setItem('opened', JSON.stringify([...opened])); } catch (e) { /* ignore */ } };
+  let startWave = 0; let startBusy = false;
+  const startPicks = () => (state.featured || []).map((f) => ({ f, p: state.projects.find((x) => x.id === f.id) })).filter((x) => x.p);
+  const waveDone = (picks, w) => picks.slice(w * WAVE, w * WAVE + WAVE).every((x) => opened.has(x.p.id));
+  function startHtml(picks, w, anim) {
+    const cur = picks.slice(w * WAVE, w * WAVE + WAVE);
+    return '<h3 class="start-title">' + (w ? 'If you only open three more' : 'If you only open three') + '</h3><div class="start-row">' + cur.map(({ f, p }, i) => `
+      <button class="start-card${anim ? ' is-in' : ''}" style="animation-delay:${i * 150}ms" data-id="${esc(p.id)}" aria-label="Open ${esc(p.title)}">
+        <span class="start-pic">${p.banner ? `<img loading="lazy" src="${esc(p.mediaPath + p.banner)}" alt="" />` : ''}</span>
+        <span class="start-text"><b>${esc(p.title)}</b><span>${esc(f.why)}</span></span>
+      </button>`).join('') + '</div>';
+  }
   function renderStart() {
     const box = $('#start-here');
     if (!box) return;
-    const picks = (state.featured || []).map((f) => ({ f, p: state.projects.find((x) => x.id === f.id) })).filter((x) => x.p);
+    const picks = startPicks();
     box.hidden = !picks.length;
-    box.innerHTML = picks.length ? `<h3 class="start-title">If you only open three</h3><div class="start-row">${picks.map(({ f, p }) => `
-      <button class="start-card" data-id="${esc(p.id)}" aria-label="Open ${esc(p.title)}">
-        <span class="start-pic">${p.banner ? `<img loading="lazy" src="${esc(p.mediaPath + p.banner)}" alt="" />` : ''}</span>
-        <span class="start-text"><b>${esc(p.title)}</b><span>${esc(f.why)}</span></span>
-      </button>`).join('')}</div>` : '';
+    // if you already opened a whole set earlier this visit, start on the next one
+    startWave = 0;
+    while ((startWave + 1) * WAVE < picks.length && waveDone(picks, startWave)) startWave++;
+    box.innerHTML = picks.length ? startHtml(picks, startWave, false) : '';
+  }
+  function advanceStart() {
+    const box = $('#start-here');
+    const picks = startPicks();
+    if (!box || startBusy || (startWave + 1) * WAVE >= picks.length || !waveDone(picks, startWave)) return;
+    startBusy = true;
+    const swap = () => { startWave++; box.innerHTML = startHtml(picks, startWave, !reduceMotion); startBusy = false; };
+    if (reduceMotion) { swap(); return; }
+    const cards = $$('.start-card', box);
+    cards.forEach((c, i) => { c.style.animationDelay = (i * 150) + 'ms'; c.classList.add('is-out'); });
+    setTimeout(swap, (cards.length - 1) * 150 + 420);
   }
 
   // https://www.youtube.com/embed/ID -> https://www.youtube.com/watch?v=ID
@@ -96,6 +123,7 @@
   let pushedHash = false;
   function openProject(id, fromHistory) {
     const p = state.projects.find((x) => x.id === id);
+    if (p) markOpened(p.id);
     if (!p) return;
     if (!fromHistory && location.hash !== '#game=' + id) { history.pushState(null, '', '#game=' + id); pushedHash = true; }
     const links = [];
@@ -398,6 +426,7 @@
     });
     $('#video-dialog').addEventListener('close', () => { $('#vid-frame').innerHTML = ''; });
     $('#project-dialog').addEventListener('close', () => {
+      setTimeout(advanceStart, 350);
       $('#pd-body').innerHTML = '';
       if (/^#game=/.test(location.hash)) {
         if (pushedHash) { pushedHash = false; history.back(); }

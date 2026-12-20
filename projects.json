@@ -1382,6 +1382,30 @@
     {
       "id": "spectral-post",
       "why": "Crazy Taxi style deliveries, but the customers are ghosts"
+    },
+    {
+      "id": "slenderwave",
+      "why": "Shipped, written up by Dread Central and played by a few YouTubers"
+    },
+    {
+      "id": "portal-wars",
+      "why": "I was lead designer on this one, on a contract"
+    },
+    {
+      "id": "mythos-trail",
+      "why": "Oregon Trail meets cosmic horror, on a terminal in a bunker"
+    },
+    {
+      "id": "glark-vs-gooblins",
+      "why": "Playable right in the page, no download"
+    },
+    {
+      "id": "marin-corsair",
+      "why": "An FTL-style Age of Sail roguelike, with my own tooling"
+    },
+    {
+      "id": "doomscroll",
+      "why": "A Cold War CRPG that never shipped, with the pitch deck"
     }
   ]
 }

@@ -432,3 +432,10 @@ main {
 .tabs::-webkit-scrollbar { display: none; }
 .badge.press { background: #efe6ff; color: #4d3a7d; }
 .video .note-line { margin: 0; padding: 0 14px 12px; font-size: .84rem; color: var(--soft); line-height: 1.35; }
+
+/* the "open three" strip swaps in the next three, one card at a time */
+@keyframes startOut { to { opacity: 0; transform: translateY(-14px) scale(.96); } }
+@keyframes startIn { from { opacity: 0; transform: translateY(14px) scale(.96); } to { opacity: 1; transform: none; } }
+.start-card.is-out { animation: startOut .38s ease forwards; pointer-events: none; }
+.start-card.is-in { animation: startIn .45s ease both; }
+@media (prefers-reduced-motion: reduce) { .start-card.is-out, .start-card.is-in { animation: none; } }
