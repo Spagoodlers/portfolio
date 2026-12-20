@@ -455,7 +455,7 @@ main {
 /* ---------- The desk backdrop and the office props floating over it ---------- */
 /* The props are free 3D models, rendered to sprite sheets in Blender. Credits: media/props/CREDITS.txt */
 .props { position: fixed; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
-.drift { position: absolute; left: 0; top: var(--y); animation: drift var(--dur) linear var(--delay) infinite; will-change: transform; }
+.drift { position: absolute; left: 0; top: var(--y); animation: drift var(--dur) linear var(--delay) infinite backwards; will-change: transform; }
 .bob { display: block; animation: bob var(--bd, 5s) ease-in-out infinite alternate; }
 .spr {
   --px: 2; opacity: .85; display: block; width: calc(var(--fw) * var(--px) * 1px); height: calc(var(--fh) * var(--px) * 1px);
@@ -482,7 +482,6 @@ body:has(dialog[open]) :is(.drift, .bob, .spr) { animation-play-state: paused; }
 .spr-soda-purple { background-image: url(media/props/soda_purple.png); --fw: 28; --fh: 44; }
 .spr-soda-lime { background-image: url(media/props/soda_lime.png); --fw: 28; --fh: 44; }
 .spr-pc90s { background-image: url(media/props/pc90s.png); --fw: 58; --fh: 49; }
-.spr-crt { background-image: url(media/props/crt.png); --fw: 54; --fh: 56; }
 .spr-duck { background-image: url(media/props/duck.png); --fw: 49; --fh: 50; }
 .spr-chair { background-image: url(media/props/chair.png); --fw: 46; --fh: 68; }
 .spr-plant { background-image: url(media/props/plant.png); --fw: 62; --fh: 53; }
