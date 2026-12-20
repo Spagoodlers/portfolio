@@ -454,7 +454,6 @@ main {
 
 /* ---------- The desk backdrop and the office props floating over it ---------- */
 /* The props are free 3D models, rendered to sprite sheets in Blender. Credits: media/props/CREDITS.txt */
-#world { position: fixed; inset: 0; z-index: 0; width: 100%; height: 100%; display: block; pointer-events: none; image-rendering: pixelated; }
 .props { position: fixed; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
 .drift { position: absolute; left: 0; top: var(--y); animation: drift var(--dur) linear var(--delay) infinite; will-change: transform; }
 .bob { display: block; animation: bob var(--bd, 5s) ease-in-out infinite alternate; }
