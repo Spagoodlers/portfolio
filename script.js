@@ -1,4 +1,4 @@
-// Spagoodlers portfolio
+﻿// Spagoodlers portfolio
 (() => {
   'use strict';
 
@@ -18,8 +18,8 @@
 
   async function load() {
     const [pj, content] = await Promise.all([
-      fetch('projects.json?v=20270107').then((r) => r.json()),
-      fetch('content.json?v=20270107').then((r) => r.json()),
+      fetch('projects.json?v=20270108').then((r) => r.json()),
+      fetch('content.json?v=20270108').then((r) => r.json()),
     ]);
     const released = pj.projects || [];
     const protos = pj.prototypes || [];
@@ -347,7 +347,7 @@
     if (!books[id]) {
       $('#rd-body').innerHTML = '<p class="rd-end">Loading…</p>';
       try {
-        books[id] = (await fetch(`writing/${encodeURIComponent(id)}.json?v=20270107`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })).chapters;
+        books[id] = (await fetch(`writing/${encodeURIComponent(id)}.json?v=20270108`).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })).chapters;
       } catch (err) {
         $('#rd-body').innerHTML = '<p class="rd-end">Could not load the text. Please try again later.</p>';
         return;
@@ -359,10 +359,11 @@
   /* ---------- Filters ---------- */
   function wireFilters(groupId, render) {
     const group = $(groupId);
+    $$('.chip', group).forEach((c) => c.setAttribute('aria-pressed', c.classList.contains('is-on')));
     group.addEventListener('click', (e) => {
       const chip = e.target.closest('.chip');
       if (!chip) return;
-      $$('.chip', group).forEach((c) => c.classList.toggle('is-on', c === chip));
+      $$('.chip', group).forEach((c) => { c.classList.toggle('is-on', c === chip); c.setAttribute('aria-pressed', c === chip); });
       render(chip.dataset.filter);
     });
   }
@@ -510,6 +511,14 @@
     });
     const first = /^#game=([\w-]+)$/.exec(location.hash);
     if (first) openProject(first[1], true);
+    // swipe through pictures on touch screens
+    let lx = null;
+    $('#lightbox').addEventListener('touchstart', (e) => { lx = e.touches[0].clientX; }, { passive: true });
+    $('#lightbox').addEventListener('touchend', (e) => {
+      if (lx === null) return;
+      const dx = e.changedTouches[0].clientX - lx; lx = null;
+      if (Math.abs(dx) > 50 && state.lightboxList.length > 1) stepLightbox(dx < 0 ? 1 : -1);
+    });
     $('.lb-prev').addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(-1); });
     $('.lb-next').addEventListener('click', (e) => { e.stopPropagation(); stepLightbox(1); });
     $('#lightbox').addEventListener('keydown', (e) => {
